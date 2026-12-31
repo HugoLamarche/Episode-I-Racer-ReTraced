@@ -1,4 +1,5 @@
 #include "input.h"
+#include "game.h"
 #include "display.h"
 
 #include "record.h"
@@ -256,12 +257,12 @@ void setMenu(bool open) {
     logf("menu: EP1ReTraced's %s\n", open ? "open" : "closed");
 }
 
-// While EP1ReTraced runs (its menu closed): the keys that are EP1ReTraced's, not the game's. U, O and P always
-// (the wipe); with the left Alt held, EP1ReTraced's shortcut letters (M P I R F H T L: some are the
+// While EP1ReTraced runs (its menu closed): the keys that are EP1ReTraced's, not the game's. U, O and P (the
+// wipe) but while a text is typed in the game (a racer's name); with the left Alt held, EP1ReTraced's shortcut letters (M P I R F H T L: some are the
 // game's own, R repairs, I and L steer). DirectInput key codes.
 bool tracerKey(DWORD dik) {
     if (!g_block || int32_t(GetTickCount() - g_block->producerAlive) >= 1000) return false;
-    if (dik == 0x16 || dik == 0x18 || dik == 0x19) return true; // U, O, P
+    if ((dik == 0x16 || dik == 0x18 || dik == 0x19) && !game::typing()) return true; // U, O, P
     if (dik == 0x42) return true;                                 // F8 (opacity micromaps on or off)
     if (!(GetAsyncKeyState(VK_LMENU) & 0x8000)) return false;
     switch (dik) {
@@ -483,7 +484,7 @@ LRESULT CALLBACK gameWindowProc(HWND w, UINT msg, WPARAM wp, LPARAM lp) {
         }
     }
     if ((keyDown || keyUp) && (wp == 'O' || wp == 'P' || wp == 'U') && !(GetKeyState(VK_LMENU) & 0x8000) && !g_menu && g_block &&
-        int32_t(GetTickCount() - g_block->producerAlive) < 1000) {
+        !game::typing() && int32_t(GetTickCount() - g_block->producerAlive) < 1000) {
         // O / P (EP1ReTraced there, its menu closed): the comparison to the game's own picture (original)
         // or to EP1ReTraced's (path traced); U to half and half. Held: once. (The game's default keys use
         // none of them.)
@@ -495,7 +496,7 @@ LRESULT CALLBACK gameWindowProc(HWND w, UINT msg, WPARAM wp, LPARAM lp) {
         return 0;
     }
     if (keyDown && !(lp & (1 << 30)) && wp == 'F' && !(GetKeyState(VK_LMENU) & 0x8000) && !g_menu && g_block &&
-        g_block->padDriving && int32_t(GetTickCount() - g_block->producerAlive) < 1000) {
+        g_block->padDriving && !game::typing() && int32_t(GetTickCount() - g_block->producerAlive) < 1000) {
         // F while driving: EP1ReTraced's headlights on or off (none of the game's default keys; on to the game too, should
         // the player have given it one).
         g_block->lampRequests = g_block->lampRequests + 1;

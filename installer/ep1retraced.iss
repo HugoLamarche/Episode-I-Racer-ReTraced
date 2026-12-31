@@ -54,8 +54,8 @@ Name: viewer; Description: "A Start menu shortcut for the track viewer (EP1ReTra
 [Files]
 Source: "{#Dist}\EP1ReTraced\ddraw.dll"; DestDir: "{app}"; Flags: ignoreversion; BeforeInstall: KeepOriginalDdraw
 Source: "{#Dist}\EP1ReTraced\ep1-retraced\app\*"; Excludes: "\data\*"; DestDir: "{app}\ep1-retraced\app"; Flags: ignoreversion recursesubdirs
-Source: "{#Dist}\EP1ReTraced\README.txt"; DestDir: "{app}\ep1-retraced"; DestName: "EP1ReTraced README.txt"; Flags: ignoreversion
-Source: "{#Dist}\EP1ReTraced\LICENSE.txt"; DestDir: "{app}\ep1-retraced"; DestName: "EP1ReTraced LICENSE.txt"; Flags: ignoreversion
+Source: "{#Dist}\EP1ReTraced\ep1-retraced\EP1ReTraced README.txt"; DestDir: "{app}\ep1-retraced"; Flags: ignoreversion
+Source: "{#Dist}\EP1ReTraced\ep1-retraced\EP1ReTraced LICENSE.txt"; DestDir: "{app}\ep1-retraced"; Flags: ignoreversion
 Source: "{#Dist}\EP1ReTraced\data\config\EP1RETRACED PAD\*"; DestDir: "{app}\data\config\EP1RETRACED PAD"; Flags: ignoreversion
 ; The look settings, one pair of lines per file (made by package.ps1).
 #include AddBackslash(Dist) + "data_files.iss"

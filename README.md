@@ -24,8 +24,9 @@ You need your own copy of the game: none of it is included here.
 
 - *Star Wars Episode I Racer* from Steam. The GOG version should work too, but has not been tried
 - Windows 10 or 11 (64-bit)
-- An NVIDIA RTX graphics card with a recent driver. So far it has only been tested on an RTX 4090. Other cards with
-  hardware ray tracing have not been tried, and would run without DLSS
+- An NVIDIA RTX graphics card with a recent driver. Tested on an RTX 4090 and an RTX 5080 (thanks to Sollidottingen
+  for testing on the 5080 and for the beta testing). Other cards with hardware ray tracing have not been tried, and would
+  run without DLSS
 
 ## Install
 
@@ -47,8 +48,10 @@ Bin. You don't need Steam's "Verify integrity of game files".
 **Careful: "Verify integrity" resets your saved game**, with or without this mod. Copy the game's `data\player` folder
 first. If you've used it and the mod is gone, run the setup again.
 
-**Without the installer**: copy what is in `EP1ReTraced.zip` into the game's folder, the one with `SWEP1RCR.EXE`. Keep a
-copy of the `ddraw.dll` it replaces.
+**Without the installer**: in the game's folder, the one with `SWEP1RCR.EXE`, rename `ddraw.dll` to `ddraw.dll.original`,
+then copy in what is in `EP1ReTraced-<version>.zip`. To remove it, delete `ddraw.dll` and give the original its name back;
+the rest is in the `ep1-retraced` folder, with your captures. In `data\config\current`, the files ending in
+`.ep1retraced-original` are your controller settings from before.
 
 ## In the game
 

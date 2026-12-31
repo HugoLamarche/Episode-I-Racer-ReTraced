@@ -159,6 +159,10 @@ void load() {
             if (!size(setting("gameWindowSize"), g_windowWidth, g_windowHeight)) g_windowWidth = g_windowHeight = 0;
             if (!o_query) g_width = g_height = 0; // (not hooked: the game's own, as it would not know ours)
             if (g_width) logf("display: the game at %lu x %lu\n", g_width, g_height);
+            const HDC screen = GetDC(nullptr);
+            logf("display: in real pixels: %s, scale %d %%, desktop %d x %d\n", IsProcessDPIAware() ? "yes" : "no",
+                 GetDeviceCaps(screen, LOGPIXELSX) * 100 / 96, GetSystemMetrics(SM_CXSCREEN), GetSystemMetrics(SM_CYSCREEN));
+            ReleaseDC(nullptr, screen);
             return TRUE;
         },
         nullptr, nullptr);
@@ -181,6 +185,13 @@ template <typename Fn> void unhook(const char* name, Fn& original) {
 } // namespace
 
 void prepare() {
+    // The game knows nothing of the display's scale (150 %...): Windows would enlarge its window, and EP1ReTraced's
+    // in it. In real pixels instead, said before any window is made (refused when already set: the exe's compatibility
+    // settings). By name: not in every Windows 10.
+    const HMODULE user = GetModuleHandleW(L"user32.dll");
+    using SetContextFn = BOOL(WINAPI*)(HANDLE);
+    const auto setContext = user ? reinterpret_cast<SetContextFn>(GetProcAddress(user, "SetProcessDpiAwarenessContext")) : nullptr;
+    if (!setContext || !setContext(reinterpret_cast<HANDLE>(INT_PTR(-4)))) SetProcessDPIAware(); // (-4: per monitor, v2)
     if (void* p = patchImport("advapi32.dll", "RegQueryValueExA", reinterpret_cast<void*>(hookQuery))) o_query = reinterpret_cast<QueryFn>(p);
     if (void* p = patchImport("advapi32.dll", "RegSetValueExA", reinterpret_cast<void*>(hookSet))) o_set = reinterpret_cast<SetFn>(p);
     if (void* p = patchImport("advapi32.dll", "RegOpenKeyExA", reinterpret_cast<void*>(hookOpen))) o_open = reinterpret_cast<OpenFn>(p);

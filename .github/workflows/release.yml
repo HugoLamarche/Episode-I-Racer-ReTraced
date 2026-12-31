@@ -41,13 +41,14 @@ jobs:
         with:
           subject-path: |
             dist/EP1ReTraced-Setup-*.exe
-            dist/EP1ReTraced.zip
+            dist/EP1ReTraced-*.zip
 
       - name: Draft release
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          $setup = "dist\EP1ReTraced-Setup-$($env:GITHUB_REF_NAME.Substring(1)).exe"
-          if (-not (Test-Path $setup)) { Write-Host "$setup is not there: the build is not named after its tag"; exit 1 }
-          gh release create $env:GITHUB_REF_NAME $setup dist\EP1ReTraced.zip dist\SHA256SUMS.txt --draft --verify-tag --title "Episode I Racer: ReTraced $env:GITHUB_REF_NAME" --notes "See the README to install. SHA256SUMS.txt holds the files' checksums."
+          $version = $env:GITHUB_REF_NAME.Substring(1)
+          $setup = "dist\EP1ReTraced-Setup-$version.exe"; $zip = "dist\EP1ReTraced-$version.zip"
+          if (-not (Test-Path $setup) -or -not (Test-Path $zip)) { Write-Host "$setup or $zip is not there: the build is not named after its tag"; exit 1 }
+          gh release create $env:GITHUB_REF_NAME $setup $zip dist\SHA256SUMS.txt --draft --verify-tag --title "Episode I Racer: ReTraced $env:GITHUB_REF_NAME" --notes "See the README to install. SHA256SUMS.txt holds the files' checksums."
           if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }

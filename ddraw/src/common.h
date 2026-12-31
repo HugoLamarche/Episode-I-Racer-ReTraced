@@ -21,6 +21,9 @@ const wchar_t* modDirW();
 std::string tracerSetting(const char* key);
 // The log: ddraw.log next to the game.
 void logf(const char* fmt, ...);
+// The game crashing: said in the log, with the file and place (Windows' own report is still made). Called again
+// later: another may have taken the place.
+void watchCrashes();
 // Points one import of the game's exe at a hook (input.cpp): the function it pointed to, or null (no such
 // import, or already the hook).
 void* patchImport(const char* dll, const char* name, void* hook);

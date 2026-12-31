@@ -510,6 +510,17 @@ bool installHooks() {
         writeBranch(view, 0xE8, reinterpret_cast<const void*>(hookRenderView));
         g_canDrawTogether = true;
     }
+    // The videos (640x480), as large as the screen fits, their shape kept: the game's own way on a screen smaller than
+    // them, else left at their size in its middle (0x4252a0: cmp esi, 640; jb: always taken).
+    BYTE* video = reinterpret_cast<BYTE*>(0x4252c7);
+    static const BYTE smaller[8] = {0x81, 0xFE, 0x80, 0x02, 0x00, 0x00, 0x72, 0x16};
+    DWORD was;
+    if (!std::memcmp(video, smaller, sizeof(smaller)) && VirtualProtect(video + 6, 1, PAGE_EXECUTE_READWRITE, &was)) {
+        video[6] = 0xEB; // jmp
+        VirtualProtect(video + 6, 1, was, &was);
+        FlushInstructionCache(GetCurrentProcess(), video + 6, 1);
+        logf("hooks: the videos as large as the screen\n");
+    }
     logf("hooks: model loads, mesh groups and suns hooked%s\n", g_canDrawTogether ? ", the 3D view too" : "");
     return true;
 }
@@ -777,6 +788,12 @@ bool driving() {
     const int32_t paused = *reinterpret_cast<const int32_t*>(0x50c5f0);
     const uint32_t state = flag & 0xf;
     return flag != 0xffffffffu && ((state == 0 && (flag & 0xf00u)) || (state == 1 && !(flag & 0x20u))) && paused == 0;
+}
+
+bool typing() {
+    // (0x4d87bc: its text cursor on, set by 0x411730 as a text box or the multiplayer chat gets the keys and
+    // cleared as it loses them)
+    return g_expectedExe && *reinterpret_cast<const int32_t*>(0x4d87bc) != 0;
 }
 
 } // namespace game

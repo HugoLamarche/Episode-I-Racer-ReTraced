@@ -20,6 +20,8 @@ uint32_t localBoostState();
 // The local racer drives: a race's countdown or its laps, not paused (else its menus: the pause menu, the
 // results, the front end, cutscenes).
 bool driving();
+// A text being typed in the game (a racer's name, the chat): every letter is the game's then.
+bool typing();
 // Once the game has its window: starts EP1ReTraced (ep1-retraced\ep1retraced.txt names it) to render into it.
 void launchTracer(HWND window);
 // What went wrong with EP1ReTraced, said on the game's screen (empty: nothing): not installed, could not be started,

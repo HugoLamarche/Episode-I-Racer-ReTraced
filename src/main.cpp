@@ -640,7 +640,6 @@ int main(int argc, char** argv) {
         wipe.easing = std::clamp(int(s.number("wipeEasing", float(wipe.easing))), 0, 2);
         wipe.gameLeft = s.flag("wipeLeft", wipe.gameLeft);
         wipe.divider = std::clamp(int(s.number("wipeLine", float(wipe.divider))), 0, 16);
-        pathTracedShare = std::clamp(s.number("pathTracedShare", pathTracedShare), 0.0f, 100.0f); // (where it was left)
         Recorder::Settings& r = recordSettings;
         const std::string codec = s.text("recCodec");
         r.codec = codec == "h264" ? VideoCodec::H264 : codec == "av1" ? VideoCodec::AV1 : VideoCodec::H265;
@@ -3982,7 +3981,10 @@ int main(int argc, char** argv) {
             // Inside the game: its picture is the UI's screen, and the game's mouse and keys reach
             // the menu while it is open (F10 in the game).
             const Swe1rPicture& game = *pictureLink.block();
-            if (menuDue && gameLink.live()) {
+            // (at the game's first 3D scene, not over its intro videos: the menu open takes the keys that skip them)
+            const Swe1rBridge& shown = gameLink.state();
+            const bool scene3D = shown.racing || ((shown.viewports[1].flags & 1u) && shown.instanceCount > 0);
+            if (menuDue && gameLink.live() && scene3D) {
                 menuDue = false;
                 if (!game.menuOpen) pictureLink.requestMenu(true);
             }
@@ -6719,9 +6721,7 @@ int main(int argc, char** argv) {
                     now["wipeEasing"] = std::to_string(wipe.easing);
                     now["wipeLeft"] = wipe.gameLeft ? "1" : "0";
                     now["wipeLine"] = std::to_string(wipe.divider);
-                    // The comparison's share, where it was left (a wipe's end, not its way there).
-                    std::snprintf(value, sizeof(value), "%.0f", wiping ? wipeTo : pathTracedShare);
-                    now["pathTracedShare"] = value;
+                    // (not the comparison's share: each start is all path traced)
                 }
                 const Recorder::Settings& r = recordSettings;
                 now["dataSet"] = dataSetChosen; // (both modes: on its own and inside the game)

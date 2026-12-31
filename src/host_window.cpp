@@ -34,7 +34,20 @@ bool HostWindow::create(void* parent) {
         if (thread_.joinable()) thread_.join();
         return false;
     }
-    std::printf("Host window: %p in the game's window %p\n", hwnd_, parent);
+    int width = 0, height = 0;
+    size(width, height);
+    MONITORINFO info{sizeof(info)};
+    GetMonitorInfoW(MonitorFromWindow(static_cast<HWND>(parent), MONITOR_DEFAULTTONEAREST), &info);
+    const int monitorWidth = info.rcMonitor.right - info.rcMonitor.left, monitorHeight = info.rcMonitor.bottom - info.rcMonitor.top;
+    std::printf("Host window: %p in the game's window %p, %d x %d on a display of %d x %d\n", hwnd_, parent, width, height,
+                monitorWidth, monitorHeight);
+    // Much larger than the display: Windows enlarges it (the display's scale, the game not in real pixels). Its
+    // images would fill the video memory: the game shows the pictures then.
+    if (monitorWidth > 0 && monitorHeight > 0 && (width > monitorWidth * 5 / 4 || height > monitorHeight * 5 / 4)) {
+        std::printf("Host window: not used, larger than the display (Windows' scaling): the game shows the pictures, without Frame Generation\n");
+        destroy();
+        return false;
+    }
     return true;
 }
 

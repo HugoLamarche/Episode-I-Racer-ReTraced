@@ -958,6 +958,15 @@ HRESULT STDMETHODCALLTYPE hookEnumDevices(IDirectInputA* self, DWORD type, LPDIE
         if (callback(&d, ref) == DIENUM_STOP) return DI_OK;
     }
     EnumContext c{callback, ref, false};
+    // The real controllers left out: Windows not asked for them at all. Listing them (or everything) makes it read the
+    // description of every USB device there is, and its old DirectInput crashes on some (DINPUT.dll+0x12941, seen on a
+    // player's PC). The mouse and the keyboard, listed by their kind, need none of that.
+    if (g_hideReal && (type == 0 || kind == DIDEVTYPE_JOYSTICK)) {
+        if (type != 0) return DI_OK;
+        const HRESULT mouse = o->enumDevices(self, DIDEVTYPE_MOUSE, forward, &c, flags);
+        if (FAILED(mouse) || c.stopped) return mouse;
+        return o->enumDevices(self, DIDEVTYPE_KEYBOARD, forward, &c, flags);
+    }
     return o->enumDevices(self, type, forward, &c, flags);
 }
 
@@ -1123,11 +1132,14 @@ void frame() {
 } // namespace vpad
 
 // The DLL loading (before the game's code): the game's DirectInputCreateA import pointed at ours.
-BOOL WINAPI DllMain(HINSTANCE, DWORD reason, LPVOID) {
+BOOL WINAPI DllMain(HINSTANCE, DWORD reason, LPVOID ending) {
     if (reason == DLL_PROCESS_ATTACH) {
+        watchCrashes();
         vpad::patchGameImport();
         vpad::prepareGame();
         display::prepare(); // (the game's resolution and window, as EP1ReTraced's settings say)
+    } else if (reason == DLL_PROCESS_DETACH && ending) {
+        logf("the game has ended\n"); // (a crash: said above it)
     }
     return TRUE;
 }

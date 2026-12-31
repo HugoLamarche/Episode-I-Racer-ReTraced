@@ -79,7 +79,7 @@ foreach ($n in $notices) {
 }
 [IO.File]::WriteAllText("$app\THIRD-PARTY-NOTICES.txt", $text.ToString())
 
-# README.txt: README.md's introduction and its sections for players, its Markdown made plain text.
+# The README installed: README.md's introduction and its sections for players, its Markdown made plain text.
 $want = @('Requirements', 'In the game', 'Controllers', 'If it runs slowly', 'If something is wrong', 'EP1ReTraced on its own', 'Legal')
 $readme = [Collections.Generic.List[string]]::new()
 $keep = $true # (the introduction, up to the first heading after the title)
@@ -102,11 +102,13 @@ foreach ($line in [IO.File]::ReadAllLines("$tracer\README.md")) {
     $line = $line -replace '`', '' -replace '\*\*', '' -replace '(?<![\w*])\*(?!\s)([^*]+)\*', '$1' -replace '\[([^\]]+)\]\([^)]+\)', '$1'
     $readme.Add($line)
 }
-[IO.File]::WriteAllLines("$root\README.txt", [string[]]$readme, [Text.UTF8Encoding]::new($true))
-Copy-Item "$tracer\LICENSE" "$root\LICENSE.txt" # (EP1ReTraced's own: MIT)
+# (in ep1-retraced, under their own names: the game has a README.TXT and a License.txt in its folder)
+[IO.File]::WriteAllLines("$root\ep1-retraced\EP1ReTraced README.txt", [string[]]$readme, [Text.UTF8Encoding]::new($true))
+Copy-Item "$tracer\LICENSE" "$root\ep1-retraced\EP1ReTraced LICENSE.txt" # (EP1ReTraced's own: MIT)
 
-$zip = "$([IO.Path]::GetFullPath($Out))\EP1ReTraced.zip"
-if (Test-Path $zip) { Remove-Item $zip -Force }
+$version = & "$PSScriptRoot\version.ps1" -Installer
+$zip = "$([IO.Path]::GetFullPath($Out))\EP1ReTraced-$version.zip"
+Get-ChildItem "$([IO.Path]::GetFullPath($Out))\EP1ReTraced*.zip" -ErrorAction SilentlyContinue | Remove-Item -Force
 Compress-Archive -Path "$root\*" -DestinationPath $zip
 $size = (Get-ChildItem $root -Recurse -File | Measure-Object Length -Sum).Sum / 1MB
 "Made $root ($([math]::Round($size, 1)) MB) and $zip"
@@ -124,7 +126,6 @@ $lines = foreach ($f in Get-ChildItem "$app\data" -File) {
     "$src; Flags: ignoreversion uninsneveruninstall; Check: DataReplace('$($f.Name)')"
 }
 [IO.File]::WriteAllLines("$dist\data_files.iss", [string[]]$lines)
-$version = & "$PSScriptRoot\version.ps1" -Installer
 Get-ChildItem "$dist\EP1ReTraced-Setup-*.exe" -ErrorAction SilentlyContinue | Remove-Item -Force
 & $iscc /Q "/DDist=$dist" "/DAppVersion=$version" "$PSScriptRoot\..\installer\ep1retraced.iss"
 if ($LASTEXITCODE -ne 0) { throw 'the installer did not build' }

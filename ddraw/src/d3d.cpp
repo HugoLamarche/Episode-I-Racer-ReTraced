@@ -108,6 +108,7 @@ HRESULT Direct3D::CreateDevice(REFCLSID, LPDIRECTDRAWSURFACE4 surface, LPDIRECT3
     if (d->target) d->target->AddRef();
     *out = d;
     logf("CreateDevice\n");
+    watchCrashes();
     return D3D_OK;
 }
 
