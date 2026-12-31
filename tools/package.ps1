@@ -93,6 +93,7 @@ foreach ($line in [IO.File]::ReadAllLines("$tracer\README.md")) {
         continue
     }
     if (-not $keep) { continue }
+    if ($line -match '^\[?!\[') { continue } # (a picture)
     if ($line -match '^\|[\s:-]+\|') { continue } # (a table's separator row)
     if ($line -match '^\|(.*)\|\s*$') {
         $cells = $Matches[1] -split '\|' | ForEach-Object { $_.Trim() }

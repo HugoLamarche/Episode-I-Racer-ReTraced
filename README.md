@@ -1,5 +1,7 @@
 # Episode I Racer: ReTraced
 
+![The start of a race in Boonta: path traced on the left, the original game from 1999 on the right](docs/thumbnail.jpg)
+
 **Star Wars Episode I Racer (1999), path traced.** A free, open source, unofficial mod that replaces the game's lighting
 with real light, shadows and reflections, in real time. The races, the physics and the HUD are the game's own.
 

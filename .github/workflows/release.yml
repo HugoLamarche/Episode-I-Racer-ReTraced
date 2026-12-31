@@ -1,5 +1,6 @@
 # A release, from a tag v*: built on the maintainer's own computer (it has the graphics card and SDKs), as a draft
-# that is checked and published by hand. Tags only, which only maintainers can push: a pull request never runs there.
+# that is checked and published by hand. Tags only, which only maintainers can push. That computer is connected for one
+# release at a time, and itself refuses any job but this workflow on the owner's version tag.
 name: Release
 
 on:

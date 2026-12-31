@@ -146,4 +146,5 @@ Alt+L in the game captures everything the DLL shares with EP1ReTraced and everyt
 ## Releases
 
 Pushing a tag `v*` builds the release on the maintainer's computer (`.github/workflows/release.yml`) as a draft, which is
-then checked and published by hand. Pull requests are never built there.
+then checked and published by hand. That computer is connected for one release at a time and refuses any other job, such as
+one from a pull request.
