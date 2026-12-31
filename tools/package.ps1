@@ -124,8 +124,7 @@ $lines = foreach ($f in Get-ChildItem "$app\data" -File) {
     "$src; Flags: ignoreversion uninsneveruninstall; Check: DataReplace('$($f.Name)')"
 }
 [IO.File]::WriteAllLines("$dist\data_files.iss", [string[]]$lines)
-$version = (& git -C $tracer log -1 --format=%cd-%h --date=format:%Y.%m.%d)
-if ($dirty.Count -gt 0) { $version += '-dirty' }
+$version = & "$PSScriptRoot\version.ps1" -Installer
 Get-ChildItem "$dist\EP1ReTraced-Setup-*.exe" -ErrorAction SilentlyContinue | Remove-Item -Force
 & $iscc /Q "/DDist=$dist" "/DAppVersion=$version" "$PSScriptRoot\..\installer\ep1retraced.iss"
 if ($LASTEXITCODE -ne 0) { throw 'the installer did not build' }

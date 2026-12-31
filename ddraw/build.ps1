@@ -3,7 +3,7 @@ $ErrorActionPreference = 'Stop'
 . "$PSScriptRoot\..\tools\vs_env.ps1" x86
 $out = "$PSScriptRoot\build"
 New-Item -ItemType Directory -Force $out | Out-Null
-# The version (the last commit's date and hash) for its Properties and its log.
+# The version (tools\version.ps1) for its Properties and its log.
 & "$PSScriptRoot\..\tools\version.ps1" -Out "$out\ep1retraced_version.h"
 Push-Location $PSScriptRoot
 try {

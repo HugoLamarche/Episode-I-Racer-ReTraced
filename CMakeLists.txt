@@ -108,7 +108,7 @@ add_executable(EP1ReTraced
     src/vma_impl.cpp)
 
 target_compile_definitions(EP1ReTraced PRIVATE VK_NO_PROTOTYPES VK_USE_PLATFORM_WIN32_KHR NOMINMAX WIN32_LEAN_AND_MEAN _CRT_SECURE_NO_WARNINGS)
-# The version (the last commit's date and hash): a header made at every build, rewritten only when it changes.
+# The version (tools/version.ps1): a header made at every build, rewritten only when it changes.
 set(VERSION_HEADER ${CMAKE_BINARY_DIR}/generated/ep1retraced_version.h)
 add_custom_target(Version
     COMMAND powershell -NoProfile -ExecutionPolicy Bypass -File ${CMAKE_SOURCE_DIR}/tools/version.ps1 -Out ${VERSION_HEADER}
