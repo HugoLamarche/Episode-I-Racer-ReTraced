@@ -40,9 +40,11 @@ how to check your download, and everything the mod does on your computer.
 **To update**, run the new setup over the old one. Your settings are kept, and so are looks you edited (the new version of
 such a file is put beside it, as `<file>.new`).
 
-**To uninstall**, use Windows' list of installed apps. The game's original `ddraw.dll` and controller settings are put back.
+**To uninstall**, use Windows' list of installed apps. The game's original `ddraw.dll` and controller settings are put back,
+and your saved game isn't touched. You don't need Steam's "Verify integrity of game files".
 
-**If the mod is gone after Steam's "Verify integrity of game files"**, run the setup again.
+**Careful: "Verify integrity" resets your saved game**, with or without this mod. Copy the game's `data\player` folder
+first. If you've used it and the mod is gone, run the setup again.
 
 **Without the installer**: copy what is in `EP1ReTraced.zip` into the game's folder, the one with `SWEP1RCR.EXE`. Keep a
 copy of the `ddraw.dll` it replaces.
