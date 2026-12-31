@@ -1,0 +1,330 @@
+# How each track looks in EP1ReTraced: [default], then a planet's ([planet:N], what its tracks share), then a
+# section per track (its model number), each over the one before. Written by the Looks tab's Save buttons.
+
+[default]
+albedo = 1
+exposure = 0.5
+eyeAdaptation = 1
+fog = 1
+fogColour = 0.82 0.78 0.7
+fogForward = 0.6
+fogSun = 8
+fogThickness = 300
+fogVisibility = 5000
+gameSun = 1
+glare = 0.08
+glareFrom = 4
+glareSize = 6
+heatHaze = 1
+heatSpeed = 1.5
+lightStreakColour = 1 1 1
+lightStreakOwnColour = 0
+lightStreakSize = 6
+lightStreakSprite = 127
+lightStreakSprite2 = 128
+secondSun = 1
+secondSunStrength = -1
+skyBrightness = 1
+skySun = 0.6
+streakAngle = 15
+streakLength = 0.74
+streakPoints = 6
+streaks = 0.012
+sunFromSky = 1
+sunThroughFog = 0.15
+timeOfDay = 10.5
+trackSky = 1
+vertexTint = 0
+
+[1] The Boonta Classic
+fogForward = 0.28
+fogSun = 8.97
+fogThickness = 261
+fogVisibility = 180
+skyBrightness = 0.1
+skySun = 1
+
+[115] Boonta Training Course
+albedo = 1
+emissionScale = 1
+exposure = 0.5
+eyeAdaptation = 1
+fog = 1
+fogColour = 0.82 0.78 0.7
+fogForward = 0.28
+fogSun = 8.97
+fogThickness = 261
+fogVisibility = 6538
+gameSun = 1
+glare = 0.08
+glareFrom = 4
+glareSize = 6
+heatHaze = 1
+heatSpeed = 1.5
+lightStreakColour = 1 1 1
+lightStreakOwnColour = 0
+lightStreakSize = 6
+lightStreakSprite = 127
+lightStreakSprite2 = 128
+metallicScale = 1
+roughnessScale = 1
+secondSun = 1
+secondSunStrength = -1
+skyBrightness = 0.1
+skySun = 1
+streakAngle = 15
+streakLength = 0.74
+streakPoints = 6
+streaks = 0.012
+sunFromSky = 1
+sunThroughFog = 0.15
+timeOfDay = 10.5
+trackSky = 1
+vertexTint = 0
+
+[128] Ando Prime Centrum
+fogColour = 0.8 0.84 0.9
+fogForward = 0.35
+fogGlow = 0.02
+fogSun = 1.5
+fogThickness = 1500
+fogVisibility = 5279.8
+vertexHue = 0.35
+
+[129] Inferno
+eyeAdaptationMax = 9
+fogColour = 0.75 0.18 0.08
+fogForward = 0.35
+fogGlow = 2.5
+fogSun = 0
+fogThickness = 3000
+fogVisibility = 40000
+vertexHue = 0.4
+
+[130] Beedo's Wild Ride
+albedo = 1
+emissionScale = 1
+exposure = 0.5
+eyeAdaptation = 1
+fog = 1
+fogColour = 1 1 1
+fogForward = 0.75
+fogSun = 2.68
+fogThickness = 322
+fogVisibility = 3003
+gameSun = 1
+glare = 0.08
+glareFrom = 4
+glareSize = 6
+heatHaze = 1
+heatSpeed = 1.5
+lightStreakColour = 1 1 1
+lightStreakOwnColour = 0
+lightStreakSize = 6
+lightStreakSprite = 127
+lightStreakSprite2 = 128
+metallicScale = 1
+roughnessScale = 1
+secondSun = 1
+secondSunStrength = -1
+skyBrightness = 1
+skySun = 0.6
+streakAngle = 15
+streakLength = 0.74
+streakPoints = 6
+streaks = 0.012
+sunFromSky = 1
+sunThroughFog = 0.15
+timeOfDay = 10.5
+trackSky = 1
+vertexTint = 0
+
+[131] Howler Gorge
+fogColour = 0.72 0.78 0.88
+fogForward = 0.35
+fogGlow = 0.02
+fogSun = 1.5
+fogThickness = 1200
+fogVisibility = 2182.7
+vertexHue = 0.35
+
+[132] Andobi Mountain Run
+fogColour = 0.84 0.87 0.93
+fogForward = 0.35
+fogGlow = 0.02
+fogSun = 1.5
+fogThickness = 1200
+fogVisibility = 2578.5
+vertexHue = 0.35
+
+[133] Aquilaris Classic
+fogColour = 0.4 0.38 0.6
+fogForward = 0.35
+fogGlow = 0.12
+fogSun = 1.5
+fogThickness = 800
+fogVisibility = 1707.3
+skySun = 0.45
+vertexHue = 0.5
+
+[134] Sunken City
+fogColour = 0.4 0.38 0.6
+fogForward = 0.35
+fogGlow = 0.12
+fogSun = 1.5
+fogThickness = 800
+fogVisibility = 1329.6
+skySun = 0.45
+vertexHue = 0.5
+
+[135] Bumpy's Breakers
+fogColour = 0.4 0.38 0.6
+fogForward = 0.35
+fogGlow = 0.12
+fogSun = 1.5
+fogThickness = 800
+fogVisibility = 1203.1
+skySun = 0.45
+vertexHue = 0.5
+
+[136] Scrapper's Run
+fogColour = 0.78 0.74 0.76
+fogForward = 0.35
+fogGlow = 0.03
+fogSun = 1.5
+fogThickness = 600
+fogVisibility = 1804.7
+vertexHue = 0.5
+
+[137] Dethro's Revenge
+fogColour = 0.78 0.74 0.76
+fogForward = 0.35
+fogGlow = 0.03
+fogSun = 1.5
+fogThickness = 600
+fogVisibility = 1477.5
+vertexHue = 0.5
+
+[138] Abyss
+fogColour = 0.78 0.74 0.76
+fogForward = 0.35
+fogGlow = 0.03
+fogSun = 1.5
+fogThickness = 600
+fogVisibility = 1994.5
+vertexHue = 0.5
+
+[139] Baroo Coast
+fogColour = 0.7 0.69 0.76
+fogForward = 0.35
+fogGlow = 0.01
+fogSun = 1.5
+fogThickness = 900
+fogVisibility = 7053
+vertexHue = 0.45
+
+[140] Grabvine Gateway
+eyeAdaptationMax = 8
+fogColour = 0.72 0.64 0.58
+fogForward = 0.35
+fogGlow = 0.05
+fogSun = 1.5
+fogThickness = 900
+fogVisibility = 7694.2
+vertexHue = 0.6
+
+[141] Fire Mountain Rally
+eyeAdaptationMax = 6
+fogColour = 0.62 0.47 0.3
+fogForward = 0.35
+fogGlow = 0.04
+fogSun = 1.5
+fogThickness = 900
+fogVisibility = 5163.8
+vertexHue = 0.45
+
+[142] Mon Gazza Speedway
+eyeAdaptationMax = 1.3
+fogColour = 0.74 0.36 0.14
+fogForward = 0.35
+fogGlow = 0.05
+fogSun = 0.8
+fogThickness = 900
+fogVisibility = 7534.2
+skySun = 0.3
+vertexHue = 0.85
+
+[143] Spice Mine Run
+eyeAdaptationMax = 1.3
+fogColour = 0.74 0.36 0.14
+fogForward = 0.35
+fogGlow = 0.12
+fogSun = 0.8
+fogThickness = 900
+fogVisibility = 2480.2
+skySun = 0.3
+vertexHue = 0.65
+
+[144] Zugga Challenge
+eyeAdaptationMax = 1.3
+fogColour = 0.74 0.36 0.14
+fogForward = 0.35
+fogGlow = 0.12
+fogSun = 0.8
+fogThickness = 900
+fogVisibility = 2076.2
+skySun = 0.3
+vertexHue = 0.65
+
+[145] Vengeance
+fogColour = 0.33 0.33 0.52
+fogSun = 0
+fogThickness = 5000
+fogVisibility = 200000
+vertexHue = 0.8
+
+[148] Executioner
+fogColour = 0.33 0.33 0.52
+fogSun = 0
+fogThickness = 5000
+fogVisibility = 200000
+vertexHue = 0.8
+
+[231] The Gauntlet
+fogColour = 0.33 0.33 0.52
+fogSun = 0
+fogThickness = 5000
+fogVisibility = 200000
+vertexHue = 0.8
+
+[232] Malastare 100
+eyeAdaptationMax = 3
+fogColour = 0.42 0.42 0.46
+fogForward = 0.35
+fogGlow = 0.06
+fogSun = 1
+fogThickness = 800
+fogVisibility = 1564
+skyBrightness = 0.7
+skySun = 0.2
+vertexHue = 0.95
+
+[233] Dug Derby
+eyeAdaptationMax = 5
+fogColour = 0.5 0.5 0.82
+fogForward = 0.35
+fogGlow = 0.12
+fogSun = 1
+fogThickness = 600
+fogVisibility = 7127
+skyBrightness = 0.7
+skySun = 0.2
+vertexHue = 0.95
+
+[315] Sebulba's Legacy
+fogColour = 1 0.3 0.05
+fogForward = 0.2
+fogSun = 15
+fogThickness = 103
+fogVisibility = 8
+vertexTint = 1

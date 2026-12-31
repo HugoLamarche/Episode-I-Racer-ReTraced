@@ -1,0 +1,15 @@
+build/
+external/
+.vs/
+.vscode/
+.idea/
+*.user
+__pycache__/
+dist/
+
+# A data set's backups (written on save)
+data/*/*.bak
+
+# Videos being made
+movie/work/
+movie/out/

@@ -1,0 +1,8 @@
+LIBRARY ddraw
+EXPORTS
+    DirectDrawCreate
+    DirectDrawCreateEx
+    DirectDrawEnumerateA
+    DirectDrawEnumerateExA
+    DirectDrawCreateClipper
+    EP1ReTracedReplay

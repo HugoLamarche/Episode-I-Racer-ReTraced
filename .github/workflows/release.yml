@@ -1,0 +1,51 @@
+# A release, from a tag v*: built on the maintainer's own computer (it has the graphics card and SDKs), as a draft
+# that is checked and published by hand. Tags only, which only maintainers can push: a pull request never runs there.
+name: Release
+
+on:
+  push:
+    tags: ['v*']
+
+permissions: {}
+
+concurrency:
+  group: release
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: [self-hosted, windows, ep1retraced-release]
+    timeout-minutes: 60
+    permissions:
+      contents: write # the draft release
+      id-token: write # the attestation: which commit and workflow made the files
+      attestations: write
+    defaults:
+      run:
+        shell: powershell
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+        with:
+          persist-credentials: false
+
+      - name: NVIDIA Streamline (its SHA-256 checked)
+        run: powershell -NoProfile -ExecutionPolicy Bypass -File tools\fetch_streamline.ps1
+
+      - name: Build, folder, zip and installer
+        run: powershell -NoProfile -ExecutionPolicy Bypass -File tools\package.ps1 -Build
+
+      - name: Attest the files
+        if: ${{ !github.event.repository.private }}
+        uses: actions/attest-build-provenance@96278af6caaf10aea03fd8d33a09a777ca52d62f # v3.2.0
+        with:
+          subject-path: |
+            dist/EP1ReTraced-Setup-*.exe
+            dist/EP1ReTraced.zip
+
+      - name: Draft release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          $setup = (Get-Item dist\EP1ReTraced-Setup-*.exe).FullName
+          gh release create $env:GITHUB_REF_NAME $setup dist\EP1ReTraced.zip dist\SHA256SUMS.txt --draft --verify-tag --title "Episode I Racer: ReTraced $env:GITHUB_REF_NAME" --notes "See the README to install. SHA256SUMS.txt holds the files' checksums."
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }

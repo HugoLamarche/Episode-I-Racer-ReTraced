@@ -1,0 +1,45 @@
+# A short video that needs no capture: python movie/movie.py build movie/example.toml
+# (movie/README.md lists what a shot can have)
+
+[video]
+fps = 60
+size = "1920x1080"
+
+[[shot]]
+name = "open"
+track = 115                 # the Boonta Training Course
+lap = [2, 4]                # along the race line, in 64ths of a lap
+length = 3.0
+in = "fade"
+title = { text = "Path traced", small = "The Boonta Training Course" }
+
+[[shot]]
+name = "dusk"
+track = 115
+lap = [30, 31]
+length = 3.0
+in = "dissolve"
+look = { exposure = [[0, 1.0], [2.5, 0.5]] }   # a look's setting, changing during the shot
+
+[[shot]]
+name = "neon"
+track = 142                 # Mon Gazza Speedway
+lap = [10, 12]
+length = 3.0
+in = "wipe"
+in_time = 0.7
+
+[[shot]]
+name = "end"
+length = 2.0                # neither track nor capture: a black card
+title = "Made with EP1ReTraced"
+out = "fade"
+
+# A race captured in the game (Alt+L starts and stops, Alt+T marks a moment), the original wiped to path traced:
+#
+# [[shot]]
+# name = "race"
+# capture = "20270101-120000"         # its name in the game's ep1-retraced\captures folder
+# at = "mark1"                        # a mark, seconds (15.0) or a frame (900)
+# length = 4.0
+# wipe = [[1.5, 0], [2.5, 1]]         # [seconds, share path traced]

@@ -1,0 +1,4570 @@
+{
+  "version": 1,
+  "presets": {
+    "Ando Buildings": {
+      "base": "Buildings",
+      "roughness": {
+        "outMin": 0.4,
+        "outMax": 0.8
+      }
+    },
+    "Ando Cliff": {
+      "base": "Cliff",
+      "roughness": {
+        "outMin": 0.35,
+        "outMax": 0.9
+      }
+    },
+    "Ando Floor": {
+      "base": "Floor",
+      "roughness": {
+        "outMin": 0.55,
+        "outMax": 0.95
+      }
+    },
+    "Ando Ice": {
+      "base": "Ando Snow",
+      "roughness": {
+        "outMin": 0.08,
+        "outMax": 0.32
+      },
+      "normalStrength": 0.4
+    },
+    "Ando Snow": {
+      "base": "Floor",
+      "roughness": {
+        "outMin": 0.6,
+        "outMax": 0.95
+      }
+    },
+    "Aquilaris Buildings": {
+      "base": "Buildings",
+      "roughness": {
+        "outMin": 0.25,
+        "outMax": 0.6
+      }
+    },
+    "Aquilaris Cliff": {
+      "base": "Cliff",
+      "roughness": {
+        "outMin": 0.35,
+        "outMax": 0.85
+      }
+    },
+    "Aquilaris Floor": {
+      "base": "Floor",
+      "roughness": {
+        "outMin": 0.22,
+        "outMax": 0.6
+      }
+    },
+    "Aquilaris Metal": {
+      "roughness": {
+        "outMin": 0.62,
+        "outMax": 1
+      },
+      "height": {
+        "outMin": 0,
+        "outMax": 1
+      },
+      "heightScale": 0,
+      "normalStrength": 1.2
+    },
+    "Backdrop": {
+      "roughness": {
+        "outMin": 1,
+        "outMax": 1
+      },
+      "emissiveMultiplier": 0,
+      "heightScale": 0
+    },
+    "Baroonda Buildings": {
+      "base": "Buildings"
+    },
+    "Baroonda Cliff": {
+      "base": "Cliff",
+      "roughness": {
+        "outMin": 0.45,
+        "outMax": 0.95
+      }
+    },
+    "Baroonda Floor": {
+      "base": "Floor",
+      "roughness": {
+        "outMin": 0.5,
+        "outMax": 0.95
+      }
+    },
+    "Baroonda Vegetation": {
+      "base": "Vegetation",
+      "roughness": {
+        "outMin": 0.4,
+        "outMax": 0.8
+      }
+    },
+    "Buildings": {
+      "height": {
+        "outMin": 0,
+        "outMax": 1
+      },
+      "emissiveMultiplier": 0,
+      "heightScale": 0.033,
+      "normalStrength": 2.66,
+      "normalBlur": 1
+    },
+    "Cliff": {
+      "roughness": {
+        "outMin": 0.481,
+        "outMax": 1
+      },
+      "height": {
+        "outMin": 0,
+        "outMax": 1
+      },
+      "emissiveMultiplier": 0,
+      "heightScale": 0,
+      "normalStrength": 0.96,
+      "normalBlur": 1
+    },
+    "Cloths": {
+      "roughness": {
+        "outMin": 0.97,
+        "outMax": 1
+      },
+      "height": {
+        "outMin": 0.209,
+        "outMax": 1
+      },
+      "heightScale": 0,
+      "normalStrength": 5.33
+    },
+    "Floor": {
+      "roughness": {
+        "outMin": 0.85,
+        "outMax": 1
+      },
+      "height": {
+        "outMin": 0,
+        "outMax": 1
+      },
+      "emissiveMultiplier": 0,
+      "heightScale": 0.01,
+      "normalStrength": 0.65,
+      "normalBlur": 1
+    },
+    "Glass": {
+      "roughness": {
+        "outMin": 0,
+        "outMax": 0.08
+      },
+      "heightScale": 0
+    },
+    "Glow": {
+      "emissive": {
+        "outMax": 1
+      },
+      "emissiveMultiplier": 20
+    },
+    "Lava": {
+      "base": "Glow",
+      "roughness": {
+        "outMin": 0.85,
+        "outMax": 1
+      },
+      "emissive": {
+        "lo": 0,
+        "hi": 0.9
+      },
+      "height": {
+        "outMin": 0,
+        "outMax": 1
+      },
+      "emissiveMultiplier": 8
+    },
+    "Leather": {
+      "roughness": {
+        "outMin": 0,
+        "outMax": 0.433
+      },
+      "height": {
+        "outMin": 0.209,
+        "outMax": 1
+      },
+      "heightScale": 0,
+      "normalStrength": 5.33
+    },
+    "Liquid": {
+      "roughness": {
+        "outMin": 0,
+        "outMax": 0.054
+      },
+      "height": {
+        "invert": true,
+        "outMin": 0.322,
+        "outMax": 0.744
+      },
+      "heightScale": 0,
+      "normalStrength": 0.61,
+      "normalBlur": 2
+    },
+    "Malastare Buildings": {
+      "base": "Buildings"
+    },
+    "Malastare Cliff": {
+      "base": "Cliff",
+      "emissive": {
+        "useKey": true,
+        "key": [0.92158204, 0.66538733, 0.002428216],
+        "keyTol": 0.109,
+        "keySoft": 0.075,
+        "outMax": 1
+      },
+      "emissiveMultiplier": 9.09,
+      "halo": 0.44
+    },
+    "Malastare Floor": {
+      "base": "Floor"
+    },
+    "Metal": {
+      "roughness": {
+        "outMin": 0.183,
+        "outMax": 0.939
+      },
+      "metallic": {
+        "outMin": 1,
+        "outMax": 1
+      },
+      "height": {
+        "outMin": 0.098,
+        "outMax": 0.65
+      },
+      "heightScale": 0,
+      "normalStrength": 1.31,
+      "normalBlur": 1
+    },
+    "Mon Gazza Buildings": {
+      "base": "Buildings",
+      "roughness": {
+        "outMin": 0.35,
+        "outMax": 0.85
+      }
+    },
+    "Mon Gazza Cliff": {
+      "base": "Cliff",
+      "roughness": {
+        "outMin": 0.5,
+        "outMax": 1
+      }
+    },
+    "Mon Gazza Floor": {
+      "base": "Floor",
+      "roughness": {
+        "outMin": 0.55,
+        "outMax": 1
+      }
+    },
+    "Oovo Cliff": {
+      "base": "Cliff",
+      "roughness": {
+        "outMin": 0.764
+      },
+      "height": {
+        "outMin": 0.063
+      },
+      "emissiveMultiplier": 1,
+      "normalStrength": 0.06,
+      "normalBlur": 0
+    },
+    "Oovo Metal": {
+      "base": "Metal",
+      "roughness": {
+        "outMin": 0,
+        "outMax": 0.236
+      },
+      "metallic": {
+        "outMin": 0
+      },
+      "height": {
+        "outMin": 0.063,
+        "outMax": 0.937
+      },
+      "normalStrength": 0.06,
+      "normalBlur": 0
+    },
+    "Ord Ibanna Buildings": {
+      "base": "Buildings",
+      "roughness": {
+        "outMin": 0.35,
+        "outMax": 0.8
+      }
+    },
+    "Ord Ibanna Floor": {
+      "base": "Floor",
+      "roughness": {
+        "outMin": 0.3,
+        "outMax": 0.75
+      }
+    },
+    "Pod Hull": {
+      "roughness": {
+        "hi": 0.6,
+        "outMin": 0.62,
+        "outMax": 0.28
+      },
+      "metallic": {
+        "source": 1,
+        "lo": 0.2,
+        "hi": 0.45,
+        "invert": true,
+        "outMax": 0.75
+      },
+      "height": {
+        "outMin": 0,
+        "outMax": 1
+      },
+      "emissiveMultiplier": 0,
+      "heightScale": 0,
+      "normalStrength": 0.8,
+      "normalBlur": 1
+    },
+    "Pod Paint": {
+      "base": "Pod Hull",
+      "roughness": {
+        "outMin": 0.5,
+        "outMax": 0.25
+      },
+      "metallic": {
+        "outMax": 0
+      }
+    },
+    "Rusted Metal": {
+      "base": "Metal",
+      "roughness": {
+        "hi": 0.605,
+        "invert": true,
+        "useKey": true,
+        "key": [0.1714, 0.1714, 0.1441],
+        "keyTol": 0.265,
+        "outMin": 0.592,
+        "outMax": 1
+      },
+      "metallic": {
+        "useKey": true,
+        "key": [0.2961, 0.2582, 0.227],
+        "keyTol": 0.5,
+        "outMin": 0
+      },
+      "height": {
+        "outMin": 0,
+        "outMax": 1
+      },
+      "emissiveMultiplier": 0,
+      "heightScale": 0.01,
+      "normalStrength": 3.3,
+      "normalBlur": 0
+    },
+    "Skin": {
+      "roughness": {
+        "outMin": 0.75,
+        "outMax": 0.45
+      },
+      "height": {
+        "outMin": 0,
+        "outMax": 1
+      },
+      "heightScale": 0,
+      "normalBlur": 1
+    },
+    "Tatooine Buildings": {
+      "base": "Buildings"
+    },
+    "Tatooine Cliff": {
+      "base": "Cliff"
+    },
+    "Tatooine Floor": {
+      "base": "Floor"
+    },
+    "Vegetation": {
+      "roughness": {
+        "outMin": 0.85,
+        "outMax": 1
+      },
+      "height": {
+        "outMin": 0,
+        "outMax": 1
+      },
+      "emissiveMultiplier": 0,
+      "heightScale": 0.01,
+      "normalStrength": 0.65,
+      "normalBlur": 1
+    }
+  },
+  "textures": {
+    "-2": {
+      "preset": "Glow",
+      "emissiveMultiplier": 30
+    },
+    "26": {
+      "preset": "Pod Hull"
+    },
+    "27": {
+      "preset": "Pod Hull"
+    },
+    "28": {
+      "preset": "Pod Hull"
+    },
+    "29": {
+      "preset": "Pod Hull",
+      "roughness": {
+        "hi": 1,
+        "outMin": 0,
+        "outMax": 0.124
+      },
+      "metallic": {
+        "source": 0,
+        "lo": 0,
+        "hi": 1,
+        "invert": false,
+        "useKey": true,
+        "key": [0.4564, 0.6105, 0.855],
+        "keyTol": 0.172,
+        "outMax": 1
+      },
+      "height": {
+        "invert": true,
+        "outMax": 0
+      },
+      "emissiveMultiplier": 1,
+      "normalStrength": 1,
+      "normalBlur": 0
+    },
+    "30": {
+      "preset": "Pod Hull",
+      "roughness": {
+        "hi": 1,
+        "outMin": 0,
+        "outMax": 0.124
+      },
+      "metallic": {
+        "source": 0,
+        "lo": 0,
+        "hi": 1,
+        "invert": false,
+        "useKey": true,
+        "key": [0.4564, 0.6105, 0.855],
+        "keyTol": 0.172,
+        "outMax": 1
+      },
+      "height": {
+        "invert": true,
+        "outMax": 0
+      },
+      "emissiveMultiplier": 1,
+      "normalStrength": 1,
+      "normalBlur": 0
+    },
+    "31": {
+      "preset": "Pod Hull",
+      "roughness": {
+        "hi": 1,
+        "outMin": 0,
+        "outMax": 0.124
+      },
+      "metallic": {
+        "source": 0,
+        "lo": 0,
+        "hi": 1,
+        "invert": false,
+        "useKey": true,
+        "key": [0.4564, 0.6105, 0.855],
+        "keyTol": 0.172,
+        "outMax": 1
+      },
+      "height": {
+        "invert": true,
+        "outMax": 0
+      },
+      "emissiveMultiplier": 1,
+      "normalStrength": 1,
+      "normalBlur": 0
+    },
+    "32": {
+      "preset": "Pod Hull"
+    },
+    "33": {
+      "preset": "Pod Hull",
+      "roughness": {
+        "hi": 1,
+        "outMin": 0,
+        "outMax": 0.124
+      },
+      "metallic": {
+        "source": 0,
+        "lo": 0,
+        "hi": 1,
+        "invert": false,
+        "useKey": true,
+        "key": [0.4564, 0.6105, 0.855],
+        "keyTol": 0.172,
+        "outMax": 1
+      },
+      "height": {
+        "invert": true,
+        "outMax": 0
+      },
+      "emissiveMultiplier": 1,
+      "normalStrength": 1,
+      "normalBlur": 0
+    },
+    "34": {
+      "preset": "Pod Hull",
+      "roughness": {
+        "hi": 1,
+        "outMin": 0,
+        "outMax": 0.124
+      },
+      "metallic": {
+        "source": 0,
+        "lo": 0,
+        "hi": 1,
+        "invert": false,
+        "useKey": true,
+        "key": [0.4564, 0.6105, 0.855],
+        "keyTol": 0.172,
+        "outMax": 1
+      },
+      "height": {
+        "invert": true,
+        "outMax": 0
+      },
+      "emissiveMultiplier": 1,
+      "normalStrength": 1,
+      "normalBlur": 0
+    },
+    "35": {
+      "preset": "Pod Hull"
+    },
+    "36": {
+      "preset": "Cloths"
+    },
+    "37": {
+      "preset": "Pod Hull",
+      "roughness": {
+        "hi": 1,
+        "outMin": 0,
+        "outMax": 0.124
+      },
+      "metallic": {
+        "source": 0,
+        "lo": 0,
+        "hi": 1,
+        "invert": false,
+        "useKey": true,
+        "key": [0.4564, 0.6105, 0.855],
+        "keyTol": 0.172,
+        "outMax": 1
+      },
+      "height": {
+        "invert": true,
+        "outMax": 0
+      },
+      "emissiveMultiplier": 1,
+      "normalStrength": 1,
+      "normalBlur": 0
+    },
+    "38": {
+      "preset": "Cloths"
+    },
+    "39": {
+      "preset": "Skin"
+    },
+    "40": {
+      "preset": "Pod Hull"
+    },
+    "41": {
+      "preset": "Pod Hull"
+    },
+    "42": {
+      "preset": "Pod Hull"
+    },
+    "43": {
+      "preset": "Leather"
+    },
+    "44": {
+      "preset": "Cloths"
+    },
+    "45": {
+      "preset": "Cloths"
+    },
+    "46": {
+      "preset": "Skin"
+    },
+    "48": {
+      "preset": "Tatooine Floor"
+    },
+    "49": {
+      "preset": "Tatooine Floor"
+    },
+    "51": {
+      "preset": "Tatooine Cliff",
+      "traced": true
+    },
+    "52": {
+      "preset": "Tatooine Floor"
+    },
+    "53": {
+      "preset": "Tatooine Cliff"
+    },
+    "54": {
+      "preset": "Tatooine Cliff"
+    },
+    "55": {
+      "preset": "Tatooine Floor"
+    },
+    "56": {
+      "preset": "Tatooine Buildings"
+    },
+    "57": {
+      "preset": "Tatooine Floor"
+    },
+    "58": {
+      "preset": "Tatooine Floor"
+    },
+    "59": {
+      "preset": "Tatooine Cliff"
+    },
+    "61": {
+      "preset": "Tatooine Floor"
+    },
+    "62": {
+      "preset": "Tatooine Cliff"
+    },
+    "63": {
+      "preset": "Rusted Metal",
+      "emissive": {
+        "source": 1,
+        "outMin": 0,
+        "outMax": 1
+      }
+    },
+    "64": {
+      "preset": "Rusted Metal",
+      "emissive": {
+        "source": 1,
+        "useKey": true,
+        "key": [1, 0.7913, 0],
+        "outMin": 0,
+        "outMax": 1
+      },
+      "emissiveMultiplier": 0.24,
+      "halo": 0
+    },
+    "65": {
+      "preset": "Rusted Metal",
+      "emissive": {
+        "source": 1,
+        "outMin": 0,
+        "outMax": 1
+      }
+    },
+    "66": {
+      "preset": "Rusted Metal",
+      "emissive": {
+        "source": 1,
+        "outMin": 0,
+        "outMax": 1
+      }
+    },
+    "67": {
+      "preset": "Tatooine Buildings",
+      "heightScale": 0.01,
+      "normalStrength": 1,
+      "normalBlur": 2
+    },
+    "68": {
+      "preset": "Tatooine Floor"
+    },
+    "69": {
+      "preset": "Tatooine Floor"
+    },
+    "70": {
+      "preset": "Tatooine Cliff"
+    },
+    "71": {
+      "preset": "Tatooine Floor"
+    },
+    "72": {
+      "preset": "Tatooine Floor"
+    },
+    "73": {
+      "preset": "Tatooine Cliff",
+      "roughness": {
+        "outMin": 0.6,
+        "outMax": 0.6
+      },
+      "heightScale": 0.01,
+      "normalStrength": 1,
+      "normalBlur": 2
+    },
+    "74": {
+      "preset": "Oovo Metal",
+      "normalBlur": 2
+    },
+    "75": {
+      "preset": "Oovo Metal",
+      "normalBlur": 2
+    },
+    "76": {
+      "preset": "Oovo Metal",
+      "normalBlur": 2
+    },
+    "77": {
+      "preset": "Tatooine Buildings"
+    },
+    "78": {
+      "preset": "Tatooine Buildings"
+    },
+    "79": {
+      "preset": "Tatooine Buildings"
+    },
+    "80": {
+      "preset": "Tatooine Buildings"
+    },
+    "81": {
+      "preset": "Tatooine Buildings"
+    },
+    "82": {
+      "preset": "Tatooine Cliff"
+    },
+    "83": {
+      "preset": "Tatooine Buildings"
+    },
+    "84": {
+      "preset": "Tatooine Buildings"
+    },
+    "85": {
+      "preset": "Tatooine Buildings"
+    },
+    "86": {
+      "preset": "Cloths",
+      "roughness": {
+        "outMin": 0.6,
+        "outMax": 0.6
+      },
+      "height": {
+        "outMin": 0
+      },
+      "emissiveMultiplier": 0,
+      "heightScale": 0.01,
+      "normalStrength": 1,
+      "normalBlur": 2
+    },
+    "87": {
+      "preset": "Tatooine Cliff",
+      "roughness": {
+        "outMin": 0.6,
+        "outMax": 0.6
+      },
+      "heightScale": 0.01,
+      "normalStrength": 1,
+      "normalBlur": 2
+    },
+    "88": {
+      "preset": "Tatooine Cliff"
+    },
+    "89": {
+      "preset": "Tatooine Cliff"
+    },
+    "91": {
+      "preset": "Tatooine Cliff",
+      "roughness": {
+        "outMin": 0.6,
+        "outMax": 0.6
+      },
+      "heightScale": 0.01,
+      "normalStrength": 0.26,
+      "normalBlur": 2
+    },
+    "92": {
+      "preset": "Tatooine Cliff"
+    },
+    "93": {
+      "preset": "Tatooine Floor"
+    },
+    "94": {
+      "preset": "Tatooine Floor"
+    },
+    "96": {
+      "preset": "Tatooine Floor"
+    },
+    "97": {
+      "preset": "Tatooine Floor"
+    },
+    "98": {
+      "preset": "Tatooine Floor"
+    },
+    "99": {
+      "preset": "Tatooine Floor"
+    },
+    "100": {
+      "preset": "Tatooine Floor"
+    },
+    "101": {
+      "preset": "Tatooine Cliff"
+    },
+    "102": {
+      "preset": "Tatooine Cliff"
+    },
+    "103": {
+      "preset": "Oovo Metal",
+      "roughness": {
+        "useKey": true,
+        "key": [0.5840785, 0.5840785, 0.5840785],
+        "keyTol": 0.481,
+        "outMin": 0,
+        "outMax": 0
+      },
+      "emissive": {
+        "key": [0.5583405, 0.5583405, 0.5583405],
+        "outMax": 1
+      },
+      "emissiveMultiplier": 2,
+      "emissivePainted": true,
+      "normalBlur": 2
+    },
+    "104": {
+      "preset": "Metal",
+      "roughness": {
+        "outMin": 0,
+        "outMax": 1
+      },
+      "height": {
+        "outMin": 0,
+        "outMax": 1
+      },
+      "emissiveMultiplier": 0,
+      "heightScale": 0.01,
+      "normalStrength": 1,
+      "normalBlur": 2
+    },
+    "107": {
+      "preset": "Pod Hull"
+    },
+    "108": {
+      "preset": "Pod Hull"
+    },
+    "109": {
+      "preset": "Pod Hull"
+    },
+    "110": {
+      "preset": "Pod Hull",
+      "roughness": {
+        "hi": 1,
+        "invert": true,
+        "outMin": 0,
+        "outMax": 1
+      },
+      "metallic": {
+        "source": 0,
+        "lo": 0,
+        "hi": 0,
+        "invert": false,
+        "outMax": 1
+      },
+      "height": {
+        "invert": true
+      },
+      "emissiveMultiplier": 1,
+      "normalStrength": 1.55,
+      "normalBlur": 0
+    },
+    "111": {
+      "preset": "Pod Hull",
+      "roughness": {
+        "hi": 1,
+        "outMin": 0,
+        "outMax": 1
+      },
+      "metallic": {
+        "source": 0,
+        "lo": 0,
+        "hi": 0,
+        "invert": false,
+        "useKey": true,
+        "invertKey": true,
+        "key": [0.7305, 0.6105, 0.1022],
+        "keyTol": 0.275,
+        "keySoft": 0.087,
+        "keyLightWeight": 0.79,
+        "outMax": 1
+      },
+      "height": {
+        "invert": true
+      },
+      "emissiveMultiplier": 1,
+      "normalStrength": 1.55,
+      "normalBlur": 0
+    },
+    "112": {
+      "preset": "Pod Hull",
+      "roughness": {
+        "hi": 1,
+        "outMin": 0,
+        "outMax": 1
+      },
+      "metallic": {
+        "source": 0,
+        "lo": 0,
+        "hi": 0,
+        "invert": false,
+        "useKey": true,
+        "invertKey": true,
+        "key": [0.7305, 0.6105, 0.1022],
+        "keyTol": 0.101,
+        "keySoft": 0.112,
+        "keyLightWeight": 1.74,
+        "outMax": 1
+      },
+      "height": {
+        "invert": true
+      },
+      "emissiveMultiplier": 1,
+      "normalStrength": 1.55,
+      "normalBlur": 0
+    },
+    "113": {
+      "preset": "Pod Hull",
+      "roughness": {
+        "hi": 1,
+        "invert": true,
+        "outMin": 0,
+        "outMax": 1
+      },
+      "metallic": {
+        "source": 0,
+        "lo": 0,
+        "hi": 0,
+        "invert": false,
+        "outMax": 1
+      },
+      "height": {
+        "invert": true
+      },
+      "emissiveMultiplier": 1,
+      "normalStrength": 1.55,
+      "normalBlur": 0
+    },
+    "114": {
+      "preset": "Pod Hull"
+    },
+    "115": {
+      "preset": "Pod Hull",
+      "roughness": {
+        "hi": 1,
+        "invert": true,
+        "outMin": 0,
+        "outMax": 1
+      },
+      "metallic": {
+        "source": 0,
+        "lo": 0,
+        "hi": 0,
+        "invert": false,
+        "outMax": 1
+      },
+      "height": {
+        "invert": true
+      },
+      "emissiveMultiplier": 1,
+      "normalStrength": 1.55,
+      "normalBlur": 0
+    },
+    "116": {
+      "preset": "Glow",
+      "emissiveMultiplier": 156.6,
+      "emissiveTint": [0.8214, 0.3905, 0],
+      "halo": 3
+    },
+    "117": {
+      "preset": "Glow",
+      "emissiveMultiplier": 85.74,
+      "emissiveTint": [0.8214, 0.3905, 0]
+    },
+    "119": {
+      "preset": "Pod Hull"
+    },
+    "120": {
+      "preset": "Pod Hull"
+    },
+    "121": {
+      "preset": "Pod Hull"
+    },
+    "122": {
+      "preset": "Pod Paint"
+    },
+    "123": {
+      "preset": "Pod Paint"
+    },
+    "124": {
+      "preset": "Pod Paint"
+    },
+    "126": {
+      "preset": "Pod Paint"
+    },
+    "127": {
+      "preset": "Pod Hull"
+    },
+    "128": {
+      "preset": "Pod Hull"
+    },
+    "129": {
+      "preset": "Pod Hull"
+    },
+    "130": {
+      "preset": "Pod Hull"
+    },
+    "131": {
+      "preset": "Pod Hull"
+    },
+    "132": {
+      "preset": "Skin"
+    },
+    "133": {
+      "preset": "Cloths"
+    },
+    "134": {
+      "preset": "Skin"
+    },
+    "135": {
+      "preset": "Cloths"
+    },
+    "136": {
+      "preset": "Skin"
+    },
+    "137": {
+      "preset": "Skin"
+    },
+    "138": {
+      "preset": "Skin"
+    },
+    "139": {
+      "preset": "Cloths"
+    },
+    "140": {
+      "preset": "Cloths"
+    },
+    "141": {
+      "preset": "Cloths"
+    },
+    "142": {
+      "preset": "Skin"
+    },
+    "145": {
+      "preset": "Pod Hull"
+    },
+    "146": {
+      "preset": "Pod Hull"
+    },
+    "147": {
+      "preset": "Pod Hull"
+    },
+    "148": {
+      "preset": "Pod Hull"
+    },
+    "149": {
+      "preset": "Pod Hull"
+    },
+    "150": {
+      "preset": "Pod Hull"
+    },
+    "151": {
+      "preset": "Pod Hull"
+    },
+    "152": {
+      "preset": "Pod Hull"
+    },
+    "153": {
+      "preset": "Pod Hull"
+    },
+    "154": {
+      "preset": "Pod Hull"
+    },
+    "155": {
+      "preset": "Pod Hull"
+    },
+    "156": {
+      "preset": "Pod Hull"
+    },
+    "157": {
+      "preset": "Pod Hull"
+    },
+    "158": {
+      "preset": "Pod Hull"
+    },
+    "159": {
+      "preset": "Pod Hull"
+    },
+    "160": {
+      "preset": "Pod Hull"
+    },
+    "161": {
+      "preset": "Pod Hull"
+    },
+    "162": {
+      "preset": "Pod Hull"
+    },
+    "163": {
+      "preset": "Cloths"
+    },
+    "164": {
+      "preset": "Pod Hull"
+    },
+    "165": {
+      "preset": "Pod Hull"
+    },
+    "166": {
+      "preset": "Pod Hull"
+    },
+    "167": {
+      "preset": "Pod Hull"
+    },
+    "168": {
+      "preset": "Pod Hull"
+    },
+    "169": {
+      "preset": "Pod Hull"
+    },
+    "170": {
+      "preset": "Pod Hull"
+    },
+    "171": {
+      "preset": "Pod Hull"
+    },
+    "172": {
+      "preset": "Pod Hull"
+    },
+    "173": {
+      "preset": "Pod Hull"
+    },
+    "174": {
+      "preset": "Pod Hull"
+    },
+    "175": {
+      "preset": "Cloths"
+    },
+    "176": {
+      "preset": "Pod Hull"
+    },
+    "177": {
+      "preset": "Cloths"
+    },
+    "178": {
+      "preset": "Skin"
+    },
+    "179": {
+      "preset": "Skin"
+    },
+    "180": {
+      "preset": "Skin"
+    },
+    "181": {
+      "preset": "Cloths"
+    },
+    "182": {
+      "preset": "Skin"
+    },
+    "185": {
+      "preset": "Pod Hull"
+    },
+    "187": {
+      "preset": "Pod Hull"
+    },
+    "188": {
+      "preset": "Pod Hull"
+    },
+    "189": {
+      "preset": "Pod Hull"
+    },
+    "190": {
+      "preset": "Pod Hull"
+    },
+    "191": {
+      "preset": "Pod Hull"
+    },
+    "192": {
+      "preset": "Pod Hull"
+    },
+    "193": {
+      "preset": "Pod Hull"
+    },
+    "194": {
+      "preset": "Pod Hull"
+    },
+    "195": {
+      "preset": "Pod Hull"
+    },
+    "196": {
+      "preset": "Pod Hull"
+    },
+    "197": {
+      "preset": "Pod Hull"
+    },
+    "198": {
+      "preset": "Pod Hull"
+    },
+    "199": {
+      "preset": "Pod Hull"
+    },
+    "200": {
+      "preset": "Pod Hull"
+    },
+    "201": {
+      "preset": "Pod Hull"
+    },
+    "202": {
+      "preset": "Pod Hull"
+    },
+    "203": {
+      "preset": "Pod Hull"
+    },
+    "204": {
+      "preset": "Pod Hull"
+    },
+    "205": {
+      "preset": "Metal",
+      "emissive": {
+        "lo": 0.75,
+        "hi": 0.95,
+        "outMin": 0,
+        "outMax": 1
+      },
+      "emissiveMultiplier": 8
+    },
+    "206": {
+      "preset": "Pod Hull"
+    },
+    "207": {
+      "preset": "Pod Hull"
+    },
+    "208": {
+      "preset": "Pod Hull"
+    },
+    "209": {
+      "preset": "Pod Hull"
+    },
+    "210": {
+      "preset": "Pod Hull"
+    },
+    "211": {
+      "preset": "Pod Hull"
+    },
+    "212": {
+      "preset": "Pod Hull"
+    },
+    "213": {
+      "preset": "Pod Hull"
+    },
+    "214": {
+      "preset": "Pod Hull"
+    },
+    "215": {
+      "preset": "Pod Hull"
+    },
+    "216": {
+      "preset": "Pod Hull"
+    },
+    "217": {
+      "preset": "Skin"
+    },
+    "218": {
+      "preset": "Skin"
+    },
+    "219": {
+      "preset": "Skin"
+    },
+    "220": {
+      "preset": "Cloths"
+    },
+    "221": {
+      "preset": "Cloths"
+    },
+    "222": {
+      "preset": "Skin"
+    },
+    "223": {
+      "preset": "Skin"
+    },
+    "226": {
+      "preset": "Pod Hull"
+    },
+    "227": {
+      "preset": "Pod Hull"
+    },
+    "228": {
+      "preset": "Skin"
+    },
+    "231": {
+      "preset": "Pod Hull"
+    },
+    "232": {
+      "preset": "Pod Hull"
+    },
+    "233": {
+      "preset": "Pod Hull"
+    },
+    "235": {
+      "preset": "Pod Hull"
+    },
+    "236": {
+      "preset": "Pod Hull"
+    },
+    "237": {
+      "preset": "Pod Hull"
+    },
+    "238": {
+      "preset": "Pod Hull"
+    },
+    "239": {
+      "preset": "Pod Hull"
+    },
+    "240": {
+      "preset": "Cloths"
+    },
+    "241": {
+      "preset": "Pod Hull"
+    },
+    "242": {
+      "preset": "Pod Hull"
+    },
+    "243": {
+      "preset": "Pod Hull"
+    },
+    "244": {
+      "preset": "Pod Hull"
+    },
+    "245": {
+      "preset": "Pod Hull"
+    },
+    "246": {
+      "preset": "Pod Hull"
+    },
+    "247": {
+      "preset": "Pod Hull"
+    },
+    "248": {
+      "preset": "Pod Hull"
+    },
+    "249": {
+      "preset": "Pod Hull"
+    },
+    "250": {
+      "preset": "Pod Hull"
+    },
+    "251": {
+      "preset": "Pod Hull"
+    },
+    "252": {
+      "preset": "Pod Hull"
+    },
+    "253": {
+      "preset": "Skin"
+    },
+    "254": {
+      "preset": "Skin"
+    },
+    "255": {
+      "preset": "Cloths"
+    },
+    "256": {
+      "preset": "Cloths"
+    },
+    "257": {
+      "preset": "Skin"
+    },
+    "258": {
+      "preset": "Skin"
+    },
+    "259": {
+      "preset": "Pod Hull"
+    },
+    "260": {
+      "preset": "Pod Hull"
+    },
+    "261": {
+      "preset": "Pod Hull"
+    },
+    "262": {
+      "preset": "Pod Hull"
+    },
+    "263": {
+      "preset": "Pod Hull"
+    },
+    "264": {
+      "preset": "Skin"
+    },
+    "265": {
+      "preset": "Pod Hull"
+    },
+    "266": {
+      "preset": "Pod Hull"
+    },
+    "267": {
+      "preset": "Pod Hull"
+    },
+    "268": {
+      "preset": "Pod Hull"
+    },
+    "269": {
+      "preset": "Pod Hull"
+    },
+    "270": {
+      "preset": "Pod Hull"
+    },
+    "271": {
+      "preset": "Pod Hull"
+    },
+    "272": {
+      "preset": "Pod Hull"
+    },
+    "273": {
+      "preset": "Pod Hull"
+    },
+    "274": {
+      "preset": "Pod Hull"
+    },
+    "275": {
+      "preset": "Pod Hull"
+    },
+    "276": {
+      "preset": "Pod Hull"
+    },
+    "277": {
+      "preset": "Pod Hull"
+    },
+    "278": {
+      "preset": "Pod Hull"
+    },
+    "279": {
+      "preset": "Pod Hull"
+    },
+    "280": {
+      "preset": "Pod Hull"
+    },
+    "281": {
+      "preset": "Pod Hull"
+    },
+    "282": {
+      "preset": "Pod Hull"
+    },
+    "283": {
+      "preset": "Pod Hull"
+    },
+    "284": {
+      "preset": "Skin"
+    },
+    "285": {
+      "preset": "Pod Hull"
+    },
+    "286": {
+      "preset": "Skin"
+    },
+    "287": {
+      "preset": "Pod Hull"
+    },
+    "288": {
+      "preset": "Pod Hull"
+    },
+    "289": {
+      "preset": "Skin"
+    },
+    "290": {
+      "preset": "Skin"
+    },
+    "293": {
+      "preset": "Skin"
+    },
+    "294": {
+      "preset": "Pod Hull"
+    },
+    "295": {
+      "preset": "Pod Hull"
+    },
+    "296": {
+      "preset": "Pod Hull"
+    },
+    "297": {
+      "preset": "Pod Hull"
+    },
+    "298": {
+      "preset": "Pod Hull"
+    },
+    "299": {
+      "preset": "Pod Hull"
+    },
+    "300": {
+      "preset": "Pod Hull"
+    },
+    "301": {
+      "preset": "Pod Hull"
+    },
+    "302": {
+      "preset": "Pod Hull"
+    },
+    "303": {
+      "preset": "Pod Hull"
+    },
+    "304": {
+      "preset": "Pod Hull"
+    },
+    "305": {
+      "preset": "Pod Hull"
+    },
+    "306": {
+      "preset": "Pod Hull"
+    },
+    "307": {
+      "preset": "Pod Hull"
+    },
+    "308": {
+      "preset": "Pod Hull"
+    },
+    "309": {
+      "preset": "Pod Hull"
+    },
+    "310": {
+      "preset": "Pod Hull"
+    },
+    "311": {
+      "preset": "Pod Hull"
+    },
+    "312": {
+      "preset": "Pod Hull"
+    },
+    "313": {
+      "preset": "Pod Hull"
+    },
+    "314": {
+      "preset": "Pod Hull"
+    },
+    "315": {
+      "preset": "Pod Hull"
+    },
+    "316": {
+      "preset": "Pod Hull"
+    },
+    "317": {
+      "preset": "Pod Hull"
+    },
+    "320": {
+      "preset": "Pod Hull"
+    },
+    "321": {
+      "preset": "Pod Hull"
+    },
+    "322": {
+      "preset": "Pod Hull"
+    },
+    "323": {
+      "preset": "Pod Hull"
+    },
+    "324": {
+      "preset": "Pod Hull"
+    },
+    "325": {
+      "preset": "Pod Hull"
+    },
+    "326": {
+      "preset": "Pod Hull"
+    },
+    "327": {
+      "preset": "Pod Hull"
+    },
+    "328": {
+      "preset": "Pod Paint"
+    },
+    "329": {
+      "preset": "Pod Paint"
+    },
+    "330": {
+      "preset": "Pod Paint"
+    },
+    "331": {
+      "preset": "Pod Paint"
+    },
+    "332": {
+      "preset": "Pod Hull"
+    },
+    "333": {
+      "preset": "Pod Hull"
+    },
+    "334": {
+      "preset": "Pod Hull"
+    },
+    "335": {
+      "preset": "Pod Hull"
+    },
+    "336": {
+      "preset": "Pod Hull"
+    },
+    "337": {
+      "preset": "Pod Paint"
+    },
+    "338": {
+      "preset": "Pod Hull"
+    },
+    "339": {
+      "preset": "Pod Hull"
+    },
+    "340": {
+      "preset": "Oovo Metal",
+      "emissive": {
+        "outMax": 1
+      },
+      "emissiveMultiplier": 179.5
+    },
+    "341": {
+      "preset": "Pod Hull"
+    },
+    "342": {
+      "preset": "Skin"
+    },
+    "343": {
+      "preset": "Pod Hull"
+    },
+    "344": {
+      "preset": "Cloths"
+    },
+    "345": {
+      "preset": "Skin"
+    },
+    "346": {
+      "preset": "Cloths"
+    },
+    "347": {
+      "preset": "Cloths"
+    },
+    "348": {
+      "preset": "Pod Hull"
+    },
+    "349": {
+      "preset": "Skin"
+    },
+    "352": {
+      "preset": "Pod Hull"
+    },
+    "353": {
+      "preset": "Pod Paint"
+    },
+    "354": {
+      "preset": "Pod Hull"
+    },
+    "355": {
+      "preset": "Pod Hull"
+    },
+    "356": {
+      "preset": "Pod Hull"
+    },
+    "357": {
+      "preset": "Pod Hull"
+    },
+    "358": {
+      "preset": "Pod Hull"
+    },
+    "359": {
+      "preset": "Pod Hull"
+    },
+    "360": {
+      "preset": "Pod Hull"
+    },
+    "361": {
+      "preset": "Pod Hull"
+    },
+    "362": {
+      "preset": "Pod Hull"
+    },
+    "363": {
+      "preset": "Pod Hull"
+    },
+    "364": {
+      "preset": "Pod Hull"
+    },
+    "365": {
+      "preset": "Pod Hull"
+    },
+    "366": {
+      "preset": "Pod Hull"
+    },
+    "367": {
+      "preset": "Pod Hull"
+    },
+    "368": {
+      "preset": "Pod Hull"
+    },
+    "369": {
+      "preset": "Cloths"
+    },
+    "370": {
+      "preset": "Cloths"
+    },
+    "371": {
+      "preset": "Skin"
+    },
+    "372": {
+      "preset": "Cloths"
+    },
+    "373": {
+      "preset": "Skin"
+    },
+    "374": {
+      "preset": "Skin"
+    },
+    "375": {
+      "preset": "Cloths"
+    },
+    "376": {
+      "preset": "Cloths"
+    },
+    "377": {
+      "preset": "Cloths"
+    },
+    "380": {
+      "preset": "Pod Hull"
+    },
+    "381": {
+      "preset": "Pod Hull"
+    },
+    "382": {
+      "preset": "Pod Hull"
+    },
+    "383": {
+      "preset": "Pod Hull"
+    },
+    "384": {
+      "preset": "Pod Hull"
+    },
+    "385": {
+      "preset": "Pod Hull"
+    },
+    "386": {
+      "preset": "Pod Hull"
+    },
+    "387": {
+      "preset": "Pod Hull"
+    },
+    "388": {
+      "preset": "Pod Hull"
+    },
+    "389": {
+      "preset": "Pod Hull"
+    },
+    "390": {
+      "preset": "Pod Hull"
+    },
+    "391": {
+      "preset": "Pod Hull"
+    },
+    "392": {
+      "preset": "Pod Hull"
+    },
+    "393": {
+      "preset": "Pod Hull"
+    },
+    "394": {
+      "preset": "Pod Hull"
+    },
+    "395": {
+      "preset": "Pod Hull"
+    },
+    "396": {
+      "preset": "Pod Hull"
+    },
+    "397": {
+      "preset": "Pod Hull"
+    },
+    "398": {
+      "preset": "Pod Hull"
+    },
+    "399": {
+      "preset": "Cloths"
+    },
+    "400": {
+      "preset": "Cloths"
+    },
+    "401": {
+      "preset": "Cloths"
+    },
+    "402": {
+      "preset": "Skin"
+    },
+    "403": {
+      "preset": "Skin"
+    },
+    "404": {
+      "preset": "Skin"
+    },
+    "405": {
+      "preset": "Cloths"
+    },
+    "408": {
+      "preset": "Skin"
+    },
+    "409": {
+      "preset": "Pod Hull"
+    },
+    "410": {
+      "preset": "Pod Hull"
+    },
+    "411": {
+      "preset": "Pod Hull"
+    },
+    "412": {
+      "preset": "Pod Hull"
+    },
+    "413": {
+      "preset": "Pod Hull"
+    },
+    "414": {
+      "preset": "Pod Hull"
+    },
+    "415": {
+      "preset": "Pod Hull"
+    },
+    "416": {
+      "preset": "Pod Hull"
+    },
+    "417": {
+      "preset": "Pod Hull"
+    },
+    "418": {
+      "preset": "Pod Hull"
+    },
+    "419": {
+      "preset": "Pod Hull"
+    },
+    "420": {
+      "preset": "Pod Hull"
+    },
+    "421": {
+      "preset": "Pod Hull"
+    },
+    "422": {
+      "preset": "Pod Paint"
+    },
+    "423": {
+      "preset": "Pod Hull"
+    },
+    "424": {
+      "preset": "Pod Hull"
+    },
+    "425": {
+      "preset": "Pod Hull"
+    },
+    "426": {
+      "preset": "Pod Hull"
+    },
+    "427": {
+      "preset": "Pod Hull"
+    },
+    "428": {
+      "preset": "Pod Hull"
+    },
+    "429": {
+      "preset": "Pod Hull"
+    },
+    "430": {
+      "preset": "Skin"
+    },
+    "431": {
+      "preset": "Skin"
+    },
+    "432": {
+      "preset": "Pod Hull"
+    },
+    "433": {
+      "preset": "Skin"
+    },
+    "434": {
+      "preset": "Skin"
+    },
+    "437": {
+      "preset": "Pod Hull"
+    },
+    "438": {
+      "preset": "Pod Hull"
+    },
+    "439": {
+      "preset": "Pod Hull"
+    },
+    "440": {
+      "preset": "Pod Hull"
+    },
+    "441": {
+      "preset": "Pod Hull"
+    },
+    "442": {
+      "preset": "Pod Hull"
+    },
+    "443": {
+      "preset": "Pod Hull"
+    },
+    "444": {
+      "preset": "Pod Hull"
+    },
+    "445": {
+      "preset": "Pod Hull"
+    },
+    "446": {
+      "preset": "Pod Hull"
+    },
+    "447": {
+      "preset": "Skin"
+    },
+    "448": {
+      "preset": "Pod Hull"
+    },
+    "449": {
+      "preset": "Pod Hull"
+    },
+    "450": {
+      "preset": "Pod Hull"
+    },
+    "451": {
+      "preset": "Pod Hull"
+    },
+    "452": {
+      "preset": "Pod Hull"
+    },
+    "453": {
+      "preset": "Pod Hull"
+    },
+    "454": {
+      "preset": "Pod Hull"
+    },
+    "455": {
+      "preset": "Pod Hull"
+    },
+    "456": {
+      "preset": "Skin"
+    },
+    "457": {
+      "preset": "Cloths"
+    },
+    "458": {
+      "preset": "Skin"
+    },
+    "459": {
+      "preset": "Pod Hull"
+    },
+    "460": {
+      "preset": "Skin"
+    },
+    "461": {
+      "preset": "Skin"
+    },
+    "462": {
+      "preset": "Cloths"
+    },
+    "463": {
+      "preset": "Cloths"
+    },
+    "466": {
+      "preset": "Pod Hull"
+    },
+    "467": {
+      "preset": "Pod Hull"
+    },
+    "468": {
+      "preset": "Pod Hull"
+    },
+    "469": {
+      "preset": "Pod Hull"
+    },
+    "470": {
+      "preset": "Pod Hull"
+    },
+    "471": {
+      "preset": "Pod Hull"
+    },
+    "472": {
+      "preset": "Pod Hull"
+    },
+    "473": {
+      "preset": "Pod Hull"
+    },
+    "474": {
+      "preset": "Pod Hull"
+    },
+    "475": {
+      "preset": "Pod Hull"
+    },
+    "476": {
+      "preset": "Pod Hull"
+    },
+    "477": {
+      "preset": "Pod Hull"
+    },
+    "478": {
+      "preset": "Pod Paint"
+    },
+    "479": {
+      "preset": "Pod Paint"
+    },
+    "480": {
+      "preset": "Pod Hull"
+    },
+    "481": {
+      "preset": "Pod Hull"
+    },
+    "482": {
+      "preset": "Pod Hull"
+    },
+    "483": {
+      "preset": "Pod Paint"
+    },
+    "484": {
+      "preset": "Skin"
+    },
+    "485": {
+      "preset": "Skin"
+    },
+    "486": {
+      "preset": "Skin"
+    },
+    "487": {
+      "preset": "Skin"
+    },
+    "488": {
+      "preset": "Cloths"
+    },
+    "489": {
+      "preset": "Cloths"
+    },
+    "490": {
+      "preset": "Cloths"
+    },
+    "491": {
+      "preset": "Cloths"
+    },
+    "492": {
+      "preset": "Cloths"
+    },
+    "493": {
+      "preset": "Cloths"
+    },
+    "496": {
+      "preset": "Pod Hull"
+    },
+    "497": {
+      "preset": "Pod Hull"
+    },
+    "498": {
+      "preset": "Pod Hull"
+    },
+    "499": {
+      "preset": "Pod Hull"
+    },
+    "500": {
+      "preset": "Pod Hull"
+    },
+    "501": {
+      "preset": "Pod Hull"
+    },
+    "502": {
+      "preset": "Pod Hull"
+    },
+    "503": {
+      "preset": "Pod Hull"
+    },
+    "504": {
+      "preset": "Pod Hull"
+    },
+    "505": {
+      "preset": "Pod Hull"
+    },
+    "506": {
+      "preset": "Pod Hull"
+    },
+    "507": {
+      "preset": "Cloths"
+    },
+    "508": {
+      "preset": "Cloths"
+    },
+    "509": {
+      "preset": "Skin"
+    },
+    "510": {
+      "preset": "Skin"
+    },
+    "511": {
+      "preset": "Cloths"
+    },
+    "512": {
+      "preset": "Skin"
+    },
+    "515": {
+      "preset": "Pod Paint"
+    },
+    "516": {
+      "preset": "Pod Hull",
+      "roughness": {
+        "hi": 1,
+        "outMin": 0.098,
+        "outMax": 0.232
+      },
+      "metallic": {
+        "lo": 0,
+        "hi": 1,
+        "useKey": true,
+        "key": [0.1441, 0.4125, 0.7305],
+        "outMax": 1
+      },
+      "height": {
+        "outMin": 0.5,
+        "outMax": 0.5
+      },
+      "emissiveMultiplier": 1,
+      "heightScale": 0.02,
+      "normalStrength": 1,
+      "normalBlur": 0
+    },
+    "517": {
+      "preset": "Pod Hull"
+    },
+    "518": {
+      "preset": "Pod Paint"
+    },
+    "519": {
+      "preset": "Pod Hull"
+    },
+    "520": {
+      "preset": "Pod Hull"
+    },
+    "521": {
+      "preset": "Pod Hull"
+    },
+    "522": {
+      "preset": "Pod Hull"
+    },
+    "523": {
+      "preset": "Pod Hull"
+    },
+    "524": {
+      "preset": "Cloths"
+    },
+    "525": {
+      "preset": "Cloths"
+    },
+    "526": {
+      "preset": "Skin"
+    },
+    "527": {
+      "preset": "Cloths"
+    },
+    "528": {
+      "preset": "Skin"
+    },
+    "529": {
+      "preset": "Skin"
+    },
+    "531": {
+      "preset": "Pod Hull"
+    },
+    "532": {
+      "preset": "Pod Hull"
+    },
+    "533": {
+      "preset": "Pod Paint"
+    },
+    "534": {
+      "preset": "Pod Hull"
+    },
+    "535": {
+      "preset": "Pod Hull"
+    },
+    "536": {
+      "preset": "Pod Hull"
+    },
+    "537": {
+      "preset": "Pod Hull"
+    },
+    "538": {
+      "preset": "Pod Hull"
+    },
+    "539": {
+      "preset": "Pod Hull"
+    },
+    "540": {
+      "preset": "Cloths"
+    },
+    "541": {
+      "preset": "Skin"
+    },
+    "542": {
+      "preset": "Pod Hull"
+    },
+    "543": {
+      "preset": "Skin"
+    },
+    "544": {
+      "preset": "Skin"
+    },
+    "547": {
+      "preset": "Pod Hull"
+    },
+    "548": {
+      "preset": "Pod Hull"
+    },
+    "549": {
+      "preset": "Pod Hull"
+    },
+    "550": {
+      "preset": "Pod Hull"
+    },
+    "551": {
+      "preset": "Pod Hull"
+    },
+    "552": {
+      "preset": "Pod Hull"
+    },
+    "553": {
+      "preset": "Pod Hull"
+    },
+    "554": {
+      "preset": "Pod Hull"
+    },
+    "555": {
+      "preset": "Pod Hull"
+    },
+    "556": {
+      "preset": "Pod Hull"
+    },
+    "557": {
+      "preset": "Pod Hull"
+    },
+    "558": {
+      "preset": "Pod Hull"
+    },
+    "559": {
+      "preset": "Pod Hull"
+    },
+    "560": {
+      "preset": "Pod Hull"
+    },
+    "561": {
+      "preset": "Pod Hull"
+    },
+    "562": {
+      "preset": "Pod Hull"
+    },
+    "563": {
+      "preset": "Pod Hull"
+    },
+    "564": {
+      "preset": "Pod Hull"
+    },
+    "565": {
+      "preset": "Pod Hull"
+    },
+    "566": {
+      "preset": "Skin"
+    },
+    "567": {
+      "preset": "Skin"
+    },
+    "568": {
+      "preset": "Skin"
+    },
+    "569": {
+      "preset": "Cloths"
+    },
+    "570": {
+      "preset": "Cloths"
+    },
+    "573": {
+      "preset": "Pod Hull"
+    },
+    "574": {
+      "preset": "Pod Hull"
+    },
+    "575": {
+      "preset": "Pod Hull"
+    },
+    "576": {
+      "preset": "Pod Hull"
+    },
+    "577": {
+      "preset": "Pod Hull"
+    },
+    "578": {
+      "preset": "Pod Hull"
+    },
+    "579": {
+      "preset": "Cloths"
+    },
+    "580": {
+      "preset": "Pod Hull"
+    },
+    "581": {
+      "preset": "Pod Hull"
+    },
+    "582": {
+      "preset": "Pod Paint"
+    },
+    "583": {
+      "preset": "Pod Paint"
+    },
+    "584": {
+      "preset": "Pod Hull"
+    },
+    "586": {
+      "preset": "Pod Hull"
+    },
+    "587": {
+      "preset": "Pod Paint"
+    },
+    "588": {
+      "preset": "Pod Paint"
+    },
+    "589": {
+      "preset": "Cloths"
+    },
+    "590": {
+      "preset": "Cloths"
+    },
+    "591": {
+      "preset": "Cloths"
+    },
+    "592": {
+      "preset": "Cloths"
+    },
+    "593": {
+      "preset": "Skin"
+    },
+    "596": {
+      "preset": "Pod Hull"
+    },
+    "597": {
+      "preset": "Pod Hull"
+    },
+    "598": {
+      "preset": "Pod Hull"
+    },
+    "599": {
+      "preset": "Pod Hull"
+    },
+    "600": {
+      "preset": "Skin"
+    },
+    "601": {
+      "preset": "Mon Gazza Floor"
+    },
+    "602": {
+      "preset": "Cloths"
+    },
+    "603": {
+      "preset": "Skin"
+    },
+    "606": {
+      "preset": "Pod Hull"
+    },
+    "607": {
+      "preset": "Pod Hull"
+    },
+    "608": {
+      "preset": "Pod Hull"
+    },
+    "609": {
+      "preset": "Pod Hull"
+    },
+    "610": {
+      "preset": "Pod Hull"
+    },
+    "611": {
+      "preset": "Pod Hull"
+    },
+    "612": {
+      "preset": "Skin"
+    },
+    "613": {
+      "preset": "Skin"
+    },
+    "614": {
+      "preset": "Skin"
+    },
+    "615": {
+      "preset": "Skin"
+    },
+    "616": {
+      "preset": "Cloths"
+    },
+    "617": {
+      "preset": "Skin"
+    },
+    "620": {
+      "preset": "Pod Hull"
+    },
+    "621": {
+      "preset": "Pod Hull"
+    },
+    "622": {
+      "preset": "Pod Hull"
+    },
+    "623": {
+      "preset": "Skin"
+    },
+    "624": {
+      "preset": "Skin"
+    },
+    "625": {
+      "preset": "Skin"
+    },
+    "628": {
+      "preset": "Pod Paint"
+    },
+    "629": {
+      "preset": "Pod Paint"
+    },
+    "630": {
+      "preset": "Cloths"
+    },
+    "631": {
+      "preset": "Skin"
+    },
+    "632": {
+      "preset": "Cloths"
+    },
+    "633": {
+      "preset": "Skin"
+    },
+    "634": {
+      "preset": "Skin"
+    },
+    "637": {
+      "preset": "Pod Hull"
+    },
+    "638": {
+      "preset": "Pod Hull"
+    },
+    "639": {
+      "preset": "Pod Hull"
+    },
+    "640": {
+      "preset": "Pod Hull"
+    },
+    "641": {
+      "preset": "Pod Hull"
+    },
+    "642": {
+      "preset": "Pod Hull"
+    },
+    "643": {
+      "preset": "Pod Hull"
+    },
+    "644": {
+      "preset": "Pod Hull"
+    },
+    "645": {
+      "preset": "Pod Hull"
+    },
+    "646": {
+      "preset": "Cloths"
+    },
+    "647": {
+      "preset": "Pod Hull"
+    },
+    "648": {
+      "preset": "Cloths"
+    },
+    "649": {
+      "preset": "Pod Hull"
+    },
+    "650": {
+      "preset": "Pod Hull"
+    },
+    "651": {
+      "preset": "Pod Hull"
+    },
+    "652": {
+      "preset": "Cloths"
+    },
+    "653": {
+      "preset": "Cloths"
+    },
+    "654": {
+      "preset": "Skin"
+    },
+    "655": {
+      "preset": "Skin"
+    },
+    "656": {
+      "preset": "Cloths"
+    },
+    "657": {
+      "preset": "Skin"
+    },
+    "658": {
+      "preset": "Skin"
+    },
+    "659": {
+      "preset": "Skin"
+    },
+    "660": {
+      "preset": "Skin"
+    },
+    "661": {
+      "preset": "Skin"
+    },
+    "669": {
+      "preset": "Glow",
+      "emissiveMultiplier": 290.2,
+      "emissiveSaturation": 0.08
+    },
+    "692": {
+      "preset": "Cliff",
+      "roughness": {
+        "outMin": 0.213
+      },
+      "height": {
+        "outMin": 0.067
+      },
+      "emissiveMultiplier": 47.11,
+      "heightScale": 0.007,
+      "normalStrength": 1.22,
+      "normalBlur": 0
+    },
+    "710": {
+      "preset": "Metal",
+      "roughness": {
+        "outMin": 0.261,
+        "outMax": 1
+      },
+      "emissive": {
+        "useKey": true,
+        "key": [1, 0.5583, 0.04092],
+        "keyTol": 0.104,
+        "outMax": 1
+      },
+      "height": {
+        "outMin": 0.5,
+        "outMax": 0.5
+      },
+      "emissiveMultiplier": 13.4,
+      "emissiveSaturation": 0.3,
+      "emissiveUseTint": true,
+      "emissiveTint": [1, 0.5583, 0.04092],
+      "halo": 0.12,
+      "heightScale": 0.02,
+      "normalStrength": 1,
+      "normalBlur": 0
+    },
+    "750": {
+      "preset": "Metal",
+      "roughness": {
+        "outMin": 0.261,
+        "outMax": 1
+      },
+      "height": {
+        "outMin": 0.5,
+        "outMax": 0.5
+      },
+      "heightScale": 0.02,
+      "normalStrength": 1,
+      "normalBlur": 0
+    },
+    "753": {
+      "preset": "Aquilaris Buildings"
+    },
+    "765": {
+      "preset": "Cloths"
+    },
+    "766": {
+      "preset": "Cloths"
+    },
+    "767": {
+      "preset": "Leather"
+    },
+    "815": {
+      "preset": "Glow",
+      "emissiveMultiplier": 290.2,
+      "emissiveSaturation": 0.08
+    },
+    "890": {
+      "preset": "Tatooine Buildings"
+    },
+    "891": {
+      "preset": "Metal"
+    },
+    "892": {
+      "preset": "Ando Ice"
+    },
+    "893": {
+      "preset": "Ando Snow"
+    },
+    "894": {
+      "preset": "Ando Snow"
+    },
+    "895": {
+      "preset": "Ando Cliff"
+    },
+    "896": {
+      "preset": "Ando Snow"
+    },
+    "897": {
+      "preset": "Ando Snow"
+    },
+    "898": {
+      "preset": "Ando Snow"
+    },
+    "899": {
+      "preset": "Ando Cliff"
+    },
+    "900": {
+      "preset": "Ando Snow"
+    },
+    "901": {
+      "preset": "Ando Cliff"
+    },
+    "902": {
+      "preset": "Ando Snow"
+    },
+    "903": {
+      "preset": "Ando Cliff"
+    },
+    "904": {
+      "preset": "Ando Cliff"
+    },
+    "905": {
+      "preset": "Ando Cliff",
+      "emissive": {
+        "useKey": true,
+        "key": [1, 0.9, 0.05],
+        "keyTol": 0.12,
+        "keySoft": 0.05,
+        "outMin": 0,
+        "outMax": 1
+      },
+      "emissiveMultiplier": 6
+    },
+    "906": {
+      "preset": "Ando Ice",
+      "roughness": {
+        "outMin": 0,
+        "outMax": 0.12
+      },
+      "height": {
+        "outMin": 0.5,
+        "outMax": 0.61
+      },
+      "emissiveMultiplier": 1,
+      "heightScale": 0.02,
+      "normalStrength": 1,
+      "normalBlur": 0
+    },
+    "907": {
+      "preset": "Ando Cliff"
+    },
+    "908": {
+      "preset": "Ando Cliff"
+    },
+    "909": {
+      "preset": "Ando Snow"
+    },
+    "910": {
+      "preset": "Ando Buildings"
+    },
+    "911": {
+      "preset": "Ando Buildings"
+    },
+    "912": {
+      "preset": "Ando Buildings"
+    },
+    "913": {
+      "preset": "Ando Buildings"
+    },
+    "914": {
+      "preset": "Ando Buildings"
+    },
+    "915": {
+      "preset": "Ando Buildings"
+    },
+    "916": {
+      "preset": "Metal"
+    },
+    "917": {
+      "preset": "Ando Buildings"
+    },
+    "918": {
+      "preset": "Ando Buildings"
+    },
+    "919": {
+      "preset": "Metal"
+    },
+    "920": {
+      "preset": "Metal"
+    },
+    "921": {
+      "preset": "Ando Ice",
+      "roughness": {
+        "outMin": 0,
+        "outMax": 0.12
+      },
+      "height": {
+        "outMin": 0.5,
+        "outMax": 0.61
+      },
+      "emissiveMultiplier": 1,
+      "heightScale": 0.02,
+      "normalStrength": 1,
+      "normalBlur": 0
+    },
+    "922": {
+      "preset": "Ando Snow",
+      "roughness": {
+        "outMin": 0.6,
+        "outMax": 0.986
+      },
+      "height": {
+        "outMin": 0.5,
+        "outMax": 0.886
+      },
+      "emissiveMultiplier": 1,
+      "heightScale": 0.02,
+      "normalStrength": 1,
+      "normalBlur": 0
+    },
+    "923": {
+      "preset": "Ando Cliff"
+    },
+    "924": {
+      "preset": "Ando Snow"
+    },
+    "925": {
+      "preset": "Ando Snow"
+    },
+    "926": {
+      "preset": "Metal"
+    },
+    "927": {
+      "preset": "Cloths"
+    },
+    "928": {
+      "preset": "Cloths"
+    },
+    "929": {
+      "preset": "Ando Snow"
+    },
+    "930": {
+      "preset": "Ando Cliff"
+    },
+    "931": {
+      "preset": "Metal"
+    },
+    "932": {
+      "preset": "Metal"
+    },
+    "934": {
+      "preset": "Liquid"
+    },
+    "935": {
+      "preset": "Metal"
+    },
+    "936": {
+      "preset": "Liquid",
+      "roughness": {
+        "outMax": 0.12
+      },
+      "height": {
+        "invert": false,
+        "outMin": 0.5,
+        "outMax": 0.61
+      },
+      "heightScale": 0.02,
+      "normalStrength": 1,
+      "normalBlur": 0,
+      "opaque": true
+    },
+    "937": {
+      "preset": "Cloths"
+    },
+    "938": {
+      "preset": "Oovo Metal"
+    },
+    "939": {
+      "preset": "Oovo Metal"
+    },
+    "940": {
+      "preset": "Ando Ice"
+    },
+    "941": {
+      "preset": "Metal"
+    },
+    "967": {
+      "preset": "Ord Ibanna Buildings",
+      "emissive": {
+        "lo": 0.8,
+        "hi": 0.95,
+        "outMin": 0,
+        "outMax": 1
+      },
+      "emissiveMultiplier": 8
+    },
+    "968": {
+      "preset": "Ord Ibanna Buildings"
+    },
+    "969": {
+      "preset": "Ord Ibanna Floor"
+    },
+    "970": {
+      "preset": "Ord Ibanna Buildings"
+    },
+    "971": {
+      "preset": "Ord Ibanna Floor"
+    },
+    "972": {
+      "preset": "Metal"
+    },
+    "973": {
+      "preset": "Ord Ibanna Buildings"
+    },
+    "974": {
+      "preset": "Ord Ibanna Buildings"
+    },
+    "975": {
+      "preset": "Ord Ibanna Buildings"
+    },
+    "977": {
+      "preset": "Ord Ibanna Buildings",
+      "emissive": {
+        "lo": 0.55,
+        "hi": 0.9,
+        "outMin": 0,
+        "outMax": 1
+      },
+      "emissiveMultiplier": 8
+    },
+    "978": {
+      "preset": "Ord Ibanna Buildings",
+      "emissive": {
+        "lo": 0.55,
+        "hi": 0.9,
+        "outMin": 0,
+        "outMax": 1
+      },
+      "emissiveMultiplier": 8
+    },
+    "979": {
+      "preset": "Metal"
+    },
+    "980": {
+      "preset": "Ord Ibanna Buildings",
+      "emissive": {
+        "lo": 0.55,
+        "hi": 0.9,
+        "outMin": 0,
+        "outMax": 1
+      },
+      "emissiveMultiplier": 8
+    },
+    "981": {
+      "preset": "Ord Ibanna Buildings"
+    },
+    "982": {
+      "preset": "Ord Ibanna Buildings"
+    },
+    "983": {
+      "preset": "Ord Ibanna Buildings"
+    },
+    "984": {
+      "preset": "Ord Ibanna Buildings"
+    },
+    "985": {
+      "preset": "Metal"
+    },
+    "986": {
+      "preset": "Metal"
+    },
+    "987": {
+      "preset": "Ord Ibanna Floor"
+    },
+    "989": {
+      "preset": "Ord Ibanna Buildings"
+    },
+    "990": {
+      "preset": "Oovo Metal"
+    },
+    "991": {
+      "preset": "Metal"
+    },
+    "992": {
+      "preset": "Metal"
+    },
+    "993": {
+      "preset": "Metal"
+    },
+    "994": {
+      "preset": "Metal"
+    },
+    "995": {
+      "preset": "Metal"
+    },
+    "996": {
+      "preset": "Cloths"
+    },
+    "997": {
+      "preset": "Leather"
+    },
+    "998": {
+      "preset": "Metal"
+    },
+    "999": {
+      "preset": "Metal"
+    },
+    "1000": {
+      "preset": "Ord Ibanna Buildings"
+    },
+    "1001": {
+      "preset": "Metal"
+    },
+    "1002": {
+      "preset": "Backdrop"
+    },
+    "1003": {
+      "preset": "Metal"
+    },
+    "1004": {
+      "preset": "Metal"
+    },
+    "1005": {
+      "preset": "Metal"
+    },
+    "1006": {
+      "preset": "Ord Ibanna Buildings"
+    },
+    "1007": {
+      "preset": "Ord Ibanna Buildings"
+    },
+    "1008": {
+      "preset": "Ord Ibanna Buildings"
+    },
+    "1009": {
+      "preset": "Oovo Metal"
+    },
+    "1010": {
+      "preset": "Metal"
+    },
+    "1011": {
+      "preset": "Metal",
+      "emissive": {
+        "lo": 0.8,
+        "hi": 0.95,
+        "outMin": 0,
+        "outMax": 1
+      },
+      "emissiveMultiplier": 5
+    },
+    "1012": {
+      "preset": "Metal"
+    },
+    "1013": {
+      "preset": "Oovo Metal"
+    },
+    "1014": {
+      "preset": "Oovo Metal"
+    },
+    "1039": {
+      "preset": "Oovo Metal"
+    },
+    "1040": {
+      "preset": "Oovo Metal"
+    },
+    "1041": {
+      "preset": "Glow",
+      "emissive": {
+        "lo": 0.7,
+        "hi": 1,
+        "outMax": 1
+      }
+    },
+    "1042": {
+      "preset": "Oovo Metal"
+    },
+    "1043": {
+      "preset": "Oovo Metal"
+    },
+    "1044": {
+      "preset": "Oovo Metal"
+    },
+    "1045": {
+      "preset": "Oovo Metal"
+    },
+    "1046": {
+      "preset": "Oovo Metal"
+    },
+    "1047": {
+      "preset": "Oovo Metal",
+      "emissive": {
+        "lo": 0.31,
+        "outMax": 1
+      },
+      "emissiveMultiplier": 19.68
+    },
+    "1048": {
+      "preset": "Oovo Cliff"
+    },
+    "1049": {
+      "preset": "Oovo Cliff"
+    },
+    "1050": {
+      "preset": "Oovo Metal"
+    },
+    "1051": {
+      "preset": "Oovo Metal"
+    },
+    "1052": {
+      "preset": "Oovo Cliff"
+    },
+    "1053": {
+      "preset": "Oovo Cliff"
+    },
+    "1054": {
+      "preset": "Oovo Metal"
+    },
+    "1055": {
+      "preset": "Oovo Metal"
+    },
+    "1056": {
+      "preset": "Oovo Metal"
+    },
+    "1057": {
+      "preset": "Oovo Metal",
+      "emissive": {
+        "useKey": true,
+        "keyTol": 0.07,
+        "keySoft": 0,
+        "outMax": 1
+      },
+      "emissiveMultiplier": 6.84
+    },
+    "1058": {
+      "preset": "Oovo Metal"
+    },
+    "1059": {
+      "preset": "Oovo Metal"
+    },
+    "1060": {
+      "preset": "Oovo Metal"
+    },
+    "1061": {
+      "preset": "Oovo Metal"
+    },
+    "1062": {
+      "preset": "Oovo Metal"
+    },
+    "1063": {
+      "preset": "Oovo Metal",
+      "emissive": {
+        "useKey": true,
+        "outMax": 1
+      },
+      "emissiveMultiplier": 7.53
+    },
+    "1064": {
+      "preset": "Oovo Metal",
+      "emissive": {
+        "outMax": 1
+      },
+      "emissiveMultiplier": 6.21
+    },
+    "1065": {
+      "preset": "Oovo Metal",
+      "emissive": {
+        "source": 1,
+        "outMax": 1
+      },
+      "emissiveMultiplier": 14.75
+    },
+    "1066": {
+      "preset": "Oovo Metal"
+    },
+    "1067": {
+      "preset": "Oovo Metal"
+    },
+    "1068": {
+      "preset": "Metal"
+    },
+    "1069": {
+      "preset": "Oovo Metal",
+      "emissive": {
+        "useKey": true,
+        "keyTol": 0.5,
+        "outMax": 1
+      },
+      "emissiveMultiplier": 10.04
+    },
+    "1070": {
+      "preset": "Metal"
+    },
+    "1071": {
+      "preset": "Oovo Metal"
+    },
+    "1072": {
+      "preset": "Metal"
+    },
+    "1073": {
+      "preset": "Oovo Metal"
+    },
+    "1074": {
+      "preset": "Metal",
+      "emissive": {
+        "lo": 0.75,
+        "hi": 0.95,
+        "outMin": 0,
+        "outMax": 1
+      },
+      "emissiveMultiplier": 10
+    },
+    "1075": {
+      "preset": "Metal"
+    },
+    "1076": {
+      "preset": "Oovo Metal"
+    },
+    "1077": {
+      "preset": "Glow",
+      "roughness": {
+        "outMin": 0,
+        "outMax": 0
+      },
+      "height": {
+        "outMin": 0,
+        "outMax": 0
+      },
+      "emissiveMultiplier": 7.54,
+      "heightScale": 0,
+      "normalStrength": 0.06
+    },
+    "1078": {
+      "preset": "Oovo Metal",
+      "emissive": {
+        "outMax": 1
+      },
+      "emissiveMultiplier": 179.5
+    },
+    "1080": {
+      "preset": "Metal"
+    },
+    "1081": {
+      "preset": "Backdrop"
+    },
+    "1082": {
+      "preset": "Backdrop"
+    },
+    "1083": {
+      "preset": "Backdrop"
+    },
+    "1084": {
+      "preset": "Backdrop"
+    },
+    "1085": {
+      "preset": "Backdrop"
+    },
+    "1086": {
+      "preset": "Backdrop"
+    },
+    "1087": {
+      "preset": "Backdrop"
+    },
+    "1088": {
+      "preset": "Backdrop"
+    },
+    "1089": {
+      "preset": "Backdrop"
+    },
+    "1090": {
+      "preset": "Backdrop"
+    },
+    "1091": {
+      "preset": "Backdrop"
+    },
+    "1092": {
+      "preset": "Backdrop"
+    },
+    "1093": {
+      "preset": "Backdrop"
+    },
+    "1094": {
+      "preset": "Backdrop"
+    },
+    "1095": {
+      "preset": "Ando Buildings"
+    },
+    "1096": {
+      "preset": "Ando Buildings"
+    },
+    "1097": {
+      "preset": "Ando Floor"
+    },
+    "1098": {
+      "preset": "Ando Buildings"
+    },
+    "1099": {
+      "preset": "Ando Buildings"
+    },
+    "1100": {
+      "preset": "Metal"
+    },
+    "1101": {
+      "preset": "Metal"
+    },
+    "1102": {
+      "preset": "Ando Buildings"
+    },
+    "1103": {
+      "preset": "Ando Buildings"
+    },
+    "1104": {
+      "preset": "Ando Buildings"
+    },
+    "1105": {
+      "preset": "Ando Buildings"
+    },
+    "1106": {
+      "preset": "Ando Buildings"
+    },
+    "1107": {
+      "preset": "Ando Buildings"
+    },
+    "1109": {
+      "preset": "Ando Buildings"
+    },
+    "1110": {
+      "preset": "Ando Buildings"
+    },
+    "1111": {
+      "preset": "Ando Buildings"
+    },
+    "1112": {
+      "preset": "Ando Buildings"
+    },
+    "1113": {
+      "preset": "Ando Buildings"
+    },
+    "1114": {
+      "preset": "Ando Snow"
+    },
+    "1115": {
+      "preset": "Ando Buildings"
+    },
+    "1116": {
+      "preset": "Ando Buildings"
+    },
+    "1117": {
+      "preset": "Ando Buildings"
+    },
+    "1118": {
+      "preset": "Ando Floor"
+    },
+    "1119": {
+      "preset": "Ando Buildings"
+    },
+    "1120": {
+      "preset": "Ando Buildings"
+    },
+    "1121": {
+      "preset": "Ando Buildings"
+    },
+    "1122": {
+      "preset": "Ando Buildings"
+    },
+    "1123": {
+      "preset": "Ando Buildings"
+    },
+    "1124": {
+      "preset": "Ando Buildings"
+    },
+    "1126": {
+      "preset": "Ando Buildings"
+    },
+    "1127": {
+      "preset": "Ando Buildings"
+    },
+    "1128": {
+      "preset": "Ando Buildings"
+    },
+    "1129": {
+      "preset": "Ando Buildings"
+    },
+    "1130": {
+      "preset": "Ando Buildings"
+    },
+    "1131": {
+      "preset": "Ando Buildings"
+    },
+    "1132": {
+      "preset": "Ando Cliff"
+    },
+    "1133": {
+      "preset": "Ando Buildings"
+    },
+    "1134": {
+      "preset": "Metal"
+    },
+    "1135": {
+      "preset": "Baroonda Cliff"
+    },
+    "1136": {
+      "preset": "Baroonda Cliff"
+    },
+    "1137": {
+      "preset": "Lava"
+    },
+    "1138": {
+      "preset": "Baroonda Vegetation"
+    },
+    "1139": {
+      "preset": "Baroonda Vegetation"
+    },
+    "1140": {
+      "preset": "Baroonda Cliff"
+    },
+    "1141": {
+      "preset": "Baroonda Cliff"
+    },
+    "1142": {
+      "preset": "Baroonda Cliff"
+    },
+    "1143": {
+      "preset": "Baroonda Floor"
+    },
+    "1144": {
+      "preset": "Glow",
+      "emissive": {
+        "lo": 0.1,
+        "hi": 0.6,
+        "outMax": 1
+      },
+      "emissiveMultiplier": 5
+    },
+    "1145": {
+      "preset": "Baroonda Cliff"
+    },
+    "1146": {
+      "preset": "Liquid"
+    },
+    "1147": {
+      "preset": "Baroonda Cliff"
+    },
+    "1148": {
+      "preset": "Baroonda Buildings"
+    },
+    "1149": {
+      "preset": "Baroonda Vegetation"
+    },
+    "1150": {
+      "preset": "Baroonda Vegetation"
+    },
+    "1151": {
+      "preset": "Baroonda Vegetation"
+    },
+    "1152": {
+      "preset": "Baroonda Vegetation"
+    },
+    "1153": {
+      "preset": "Baroonda Vegetation"
+    },
+    "1154": {
+      "preset": "Baroonda Buildings"
+    },
+    "1155": {
+      "preset": "Baroonda Buildings"
+    },
+    "1166": {
+      "preset": "Leather"
+    },
+    "1167": {
+      "preset": "Backdrop"
+    },
+    "1168": {
+      "preset": "Leather"
+    },
+    "1169": {
+      "preset": "Aquilaris Metal"
+    },
+    "1170": {
+      "preset": "Metal"
+    },
+    "1171": {
+      "preset": "Aquilaris Metal"
+    },
+    "1172": {
+      "preset": "Metal"
+    },
+    "1173": {
+      "preset": "Aquilaris Metal"
+    },
+    "1174": {
+      "preset": "Aquilaris Metal"
+    },
+    "1175": {
+      "preset": "Aquilaris Floor"
+    },
+    "1176": {
+      "preset": "Aquilaris Metal"
+    },
+    "1177": {
+      "preset": "Metal"
+    },
+    "1178": {
+      "preset": "Metal",
+      "emissive": {
+        "useKey": true,
+        "key": [1, 0.9, 0],
+        "keyTol": 0.1,
+        "keySoft": 0.05,
+        "outMin": 0,
+        "outMax": 1
+      },
+      "emissiveMultiplier": 6
+    },
+    "1179": {
+      "preset": "Aquilaris Buildings"
+    },
+    "1180": {
+      "preset": "Aquilaris Buildings"
+    },
+    "1181": {
+      "preset": "Metal"
+    },
+    "1182": {
+      "preset": "Metal"
+    },
+    "1183": {
+      "preset": "Metal"
+    },
+    "1184": {
+      "preset": "Glow",
+      "emissive": {
+        "source": 1,
+        "useKey": true,
+        "key": [0.1714, 0.6654, 1],
+        "keyTol": 0.101,
+        "keySoft": 0.104
+      },
+      "emissiveMultiplier": 1.62,
+      "halo": 0.97
+    },
+    "1185": {
+      "preset": "Aquilaris Buildings"
+    },
+    "1186": {
+      "preset": "Metal"
+    },
+    "1187": {
+      "preset": "Aquilaris Cliff"
+    },
+    "1188": {
+      "preset": "Backdrop"
+    },
+    "1189": {
+      "preset": "Liquid",
+      "roughness": {
+        "outMax": 0
+      },
+      "height": {
+        "invert": false,
+        "outMin": 0.201,
+        "outMax": 0.783
+      },
+      "heightScale": 0.002,
+      "normalStrength": 1,
+      "normalBlur": 0
+    },
+    "1190": {
+      "preset": "Aquilaris Floor"
+    },
+    "1191": {
+      "preset": "Rusted Metal"
+    },
+    "1192": {
+      "preset": "Metal",
+      "roughness": {
+        "outMin": 0.555,
+        "outMax": 1
+      },
+      "height": {
+        "outMin": 0,
+        "outMax": 1
+      },
+      "normalStrength": 8.56,
+      "normalBlur": 0
+    },
+    "1193": {
+      "preset": "Aquilaris Floor"
+    },
+    "1194": {
+      "preset": "Liquid",
+      "roughness": {
+        "outMax": 0
+      },
+      "height": {
+        "invert": false,
+        "outMin": 0,
+        "outMax": 1
+      },
+      "normalStrength": 1.31,
+      "normalBlur": 0
+    },
+    "1195": {
+      "preset": "Aquilaris Cliff"
+    },
+    "1196": {
+      "preset": "Aquilaris Metal"
+    },
+    "1197": {
+      "preset": "Aquilaris Metal"
+    },
+    "1198": {
+      "preset": "Glow",
+      "emissive": {
+        "useKey": true,
+        "key": [1, 0.855, 0.855],
+        "keyTol": 0.101,
+        "keySoft": 0.062
+      },
+      "emissiveMultiplier": 42.45,
+      "halo": 0.31
+    },
+    "1199": {
+      "preset": "Aquilaris Metal"
+    },
+    "1200": {
+      "preset": "Glow",
+      "emissive": {
+        "useKey": true,
+        "key": [1, 0.855, 0.855],
+        "keyTol": 0.101,
+        "keySoft": 0.062
+      },
+      "emissiveMultiplier": 42.45,
+      "halo": 0.31
+    },
+    "1201": {
+      "preset": "Aquilaris Cliff"
+    },
+    "1202": {
+      "preset": "Glass"
+    },
+    "1203": {
+      "preset": "Aquilaris Cliff"
+    },
+    "1204": {
+      "preset": "Aquilaris Metal"
+    },
+    "1205": {
+      "preset": "Aquilaris Buildings"
+    },
+    "1206": {
+      "preset": "Aquilaris Buildings"
+    },
+    "1207": {
+      "preset": "Glow",
+      "emissive": {
+        "source": 1,
+        "useKey": true,
+        "key": [0.1714, 0.6654, 1],
+        "keyTol": 0.101,
+        "keySoft": 0.104
+      },
+      "emissiveMultiplier": 1.62,
+      "halo": 0.97
+    },
+    "1208": {
+      "preset": "Aquilaris Buildings"
+    },
+    "1209": {
+      "preset": "Metal",
+      "roughness": {
+        "outMin": 0,
+        "outMax": 0.236
+      },
+      "metallic": {
+        "outMin": 0
+      },
+      "height": {
+        "outMin": 0.063,
+        "outMax": 0.937
+      },
+      "normalStrength": 0.06,
+      "normalBlur": 0
+    },
+    "1210": {
+      "preset": "Aquilaris Buildings"
+    },
+    "1211": {
+      "preset": "Rusted Metal"
+    },
+    "1212": {
+      "preset": "Aquilaris Buildings"
+    },
+    "1213": {
+      "preset": "Aquilaris Buildings"
+    },
+    "1214": {
+      "preset": "Metal"
+    },
+    "1215": {
+      "preset": "Glow",
+      "emissive": {
+        "source": 1,
+        "useKey": true,
+        "key": [0.1714, 0.6654, 1],
+        "keyTol": 0.101,
+        "keySoft": 0.104
+      },
+      "emissiveMultiplier": 1.62,
+      "halo": 0.97
+    },
+    "1216": {
+      "preset": "Metal"
+    },
+    "1217": {
+      "preset": "Metal",
+      "roughness": {
+        "outMin": 0.555,
+        "outMax": 1
+      },
+      "height": {
+        "outMin": 0,
+        "outMax": 1
+      },
+      "normalStrength": 8.56,
+      "normalBlur": 0
+    },
+    "1218": {
+      "preset": "Aquilaris Buildings"
+    },
+    "1219": {
+      "preset": "Metal",
+      "roughness": {
+        "outMin": 0,
+        "outMax": 0.236
+      },
+      "metallic": {
+        "outMin": 0
+      },
+      "height": {
+        "outMin": 0.063,
+        "outMax": 0.937
+      },
+      "normalStrength": 0.06,
+      "normalBlur": 0
+    },
+    "1220": {
+      "preset": "Metal"
+    },
+    "1221": {
+      "preset": "Aquilaris Buildings"
+    },
+    "1222": {
+      "preset": "Glow",
+      "emissive": {
+        "useKey": true,
+        "keyTol": 0.408
+      },
+      "emissiveMultiplier": 4.23,
+      "emissiveSaturation": 0.24,
+      "halo": 3
+    },
+    "1223": {
+      "preset": "Aquilaris Buildings"
+    },
+    "1224": {
+      "preset": "Aquilaris Buildings"
+    },
+    "1225": {
+      "preset": "Leather"
+    },
+    "1226": {
+      "preset": "Aquilaris Floor"
+    },
+    "1228": {
+      "preset": "Baroonda Floor"
+    },
+    "1229": {
+      "preset": "Metal",
+      "roughness": {
+        "outMin": 0.555,
+        "outMax": 1
+      },
+      "height": {
+        "outMin": 0,
+        "outMax": 1
+      },
+      "normalStrength": 8.56,
+      "normalBlur": 0
+    },
+    "1230": {
+      "preset": "Metal",
+      "roughness": {
+        "outMin": 0.379,
+        "outMax": 1
+      },
+      "metallic": {
+        "outMin": 0,
+        "outMax": 0
+      },
+      "emissive": {
+        "useKey": true,
+        "key": [0.9216, 0.9216, 0.9216],
+        "keyTol": 0.03,
+        "outMax": 1
+      },
+      "height": {
+        "outMin": 0,
+        "outMax": 1
+      },
+      "emissiveMultiplier": 10.04,
+      "halo": 0.24,
+      "heightScale": 0,
+      "normalStrength": 1.63
+    },
+    "1231": {
+      "preset": "Aquilaris Metal"
+    },
+    "1232": {
+      "preset": "Aquilaris Metal"
+    },
+    "1233": {
+      "preset": "Metal",
+      "roughness": {
+        "outMin": 0.379,
+        "outMax": 1
+      },
+      "metallic": {
+        "outMin": 0,
+        "outMax": 0
+      },
+      "emissive": {
+        "useKey": true,
+        "key": [0.9216, 0.9216, 0.9216],
+        "keyTol": 0.03,
+        "outMax": 1
+      },
+      "height": {
+        "outMin": 0,
+        "outMax": 1
+      },
+      "emissiveMultiplier": 10.04,
+      "halo": 0.24,
+      "heightScale": 0,
+      "normalStrength": 1.63
+    },
+    "1234": {
+      "preset": "Liquid"
+    },
+    "1235": {
+      "preset": "Vegetation"
+    },
+    "1236": {
+      "preset": "Metal",
+      "roughness": {
+        "outMin": 0.555,
+        "outMax": 1
+      },
+      "height": {
+        "outMin": 0,
+        "outMax": 1
+      },
+      "normalStrength": 8.56,
+      "normalBlur": 0
+    },
+    "1237": {
+      "preset": "Liquid",
+      "traced": true,
+      "opaque": true
+    },
+    "1238": {
+      "preset": "Rusted Metal"
+    },
+    "1252": {
+      "preset": "Aquilaris Buildings"
+    },
+    "1253": {
+      "preset": "Rusted Metal"
+    },
+    "1254": {
+      "preset": "Rusted Metal"
+    },
+    "1256": {
+      "preset": "Liquid"
+    },
+    "1257": {
+      "preset": "Liquid"
+    },
+    "1258": {
+      "preset": "Liquid"
+    },
+    "1259": {
+      "preset": "Aquilaris Cliff"
+    },
+    "1260": {
+      "preset": "Baroonda Cliff"
+    },
+    "1261": {
+      "preset": "Baroonda Buildings"
+    },
+    "1262": {
+      "preset": "Baroonda Buildings"
+    },
+    "1263": {
+      "preset": "Baroonda Buildings"
+    },
+    "1264": {
+      "preset": "Baroonda Floor"
+    },
+    "1265": {
+      "preset": "Baroonda Floor"
+    },
+    "1266": {
+      "preset": "Baroonda Floor"
+    },
+    "1267": {
+      "preset": "Baroonda Buildings"
+    },
+    "1268": {
+      "preset": "Baroonda Floor"
+    },
+    "1269": {
+      "preset": "Baroonda Floor"
+    },
+    "1270": {
+      "preset": "Baroonda Floor"
+    },
+    "1271": {
+      "preset": "Baroonda Floor"
+    },
+    "1272": {
+      "preset": "Baroonda Buildings"
+    },
+    "1273": {
+      "preset": "Baroonda Buildings"
+    },
+    "1274": {
+      "preset": "Baroonda Buildings"
+    },
+    "1275": {
+      "preset": "Baroonda Cliff"
+    },
+    "1276": {
+      "preset": "Baroonda Vegetation"
+    },
+    "1277": {
+      "preset": "Baroonda Floor"
+    },
+    "1278": {
+      "preset": "Baroonda Buildings"
+    },
+    "1279": {
+      "preset": "Baroonda Buildings"
+    },
+    "1280": {
+      "preset": "Baroonda Buildings"
+    },
+    "1281": {
+      "preset": "Baroonda Cliff"
+    },
+    "1282": {
+      "preset": "Baroonda Floor"
+    },
+    "1283": {
+      "preset": "Metal"
+    },
+    "1284": {
+      "preset": "Baroonda Vegetation"
+    },
+    "1285": {
+      "preset": "Baroonda Buildings"
+    },
+    "1286": {
+      "preset": "Baroonda Buildings"
+    },
+    "1287": {
+      "preset": "Baroonda Buildings"
+    },
+    "1288": {
+      "preset": "Baroonda Buildings"
+    },
+    "1289": {
+      "preset": "Baroonda Buildings"
+    },
+    "1290": {
+      "preset": "Baroonda Buildings"
+    },
+    "1291": {
+      "preset": "Baroonda Floor"
+    },
+    "1292": {
+      "preset": "Baroonda Vegetation"
+    },
+    "1293": {
+      "preset": "Baroonda Floor"
+    },
+    "1294": {
+      "preset": "Baroonda Floor"
+    },
+    "1295": {
+      "preset": "Baroonda Vegetation"
+    },
+    "1296": {
+      "preset": "Baroonda Buildings"
+    },
+    "1297": {
+      "preset": "Baroonda Cliff"
+    },
+    "1298": {
+      "preset": "Baroonda Cliff"
+    },
+    "1299": {
+      "preset": "Baroonda Cliff"
+    },
+    "1300": {
+      "preset": "Baroonda Floor"
+    },
+    "1301": {
+      "preset": "Liquid"
+    },
+    "1302": {
+      "preset": "Baroonda Vegetation"
+    },
+    "1303": {
+      "preset": "Baroonda Vegetation"
+    },
+    "1304": {
+      "preset": "Baroonda Vegetation"
+    },
+    "1305": {
+      "preset": "Baroonda Buildings"
+    },
+    "1306": {
+      "preset": "Baroonda Vegetation"
+    },
+    "1307": {
+      "preset": "Baroonda Vegetation"
+    },
+    "1308": {
+      "preset": "Baroonda Vegetation"
+    },
+    "1319": {
+      "preset": "Baroonda Buildings"
+    },
+    "1320": {
+      "preset": "Baroonda Vegetation"
+    },
+    "1321": {
+      "preset": "Backdrop"
+    },
+    "1322": {
+      "preset": "Baroonda Floor"
+    },
+    "1323": {
+      "preset": "Baroonda Buildings"
+    },
+    "1324": {
+      "preset": "Baroonda Buildings"
+    },
+    "1325": {
+      "preset": "Baroonda Buildings"
+    },
+    "1326": {
+      "preset": "Baroonda Vegetation"
+    },
+    "1327": {
+      "preset": "Baroonda Vegetation"
+    },
+    "1328": {
+      "preset": "Liquid",
+      "opaque": true
+    },
+    "1329": {
+      "preset": "Baroonda Vegetation"
+    },
+    "1330": {
+      "preset": "Baroonda Buildings"
+    },
+    "1331": {
+      "preset": "Baroonda Vegetation"
+    },
+    "1332": {
+      "preset": "Baroonda Vegetation"
+    },
+    "1333": {
+      "preset": "Baroonda Vegetation"
+    },
+    "1335": {
+      "preset": "Baroonda Vegetation"
+    },
+    "1336": {
+      "preset": "Baroonda Vegetation"
+    },
+    "1337": {
+      "preset": "Baroonda Vegetation"
+    },
+    "1338": {
+      "preset": "Baroonda Buildings"
+    },
+    "1339": {
+      "preset": "Baroonda Vegetation"
+    },
+    "1340": {
+      "preset": "Baroonda Floor"
+    },
+    "1341": {
+      "preset": "Baroonda Cliff"
+    },
+    "1342": {
+      "preset": "Mon Gazza Cliff"
+    },
+    "1343": {
+      "preset": "Metal"
+    },
+    "1344": {
+      "preset": "Floor"
+    },
+    "1345": {
+      "preset": "Mon Gazza Buildings"
+    },
+    "1346": {
+      "preset": "Metal"
+    },
+    "1348": {
+      "preset": "Glow",
+      "emissive": {
+        "lo": 0.35,
+        "hi": 0.8,
+        "outMax": 1
+      },
+      "emissiveMultiplier": 15
+    },
+    "1349": {
+      "preset": "Glow",
+      "emissive": {
+        "lo": 0.45,
+        "hi": 0.8,
+        "outMax": 1
+      },
+      "emissiveMultiplier": 15
+    },
+    "1350": {
+      "preset": "Glow",
+      "emissive": {
+        "lo": 0.3,
+        "hi": 0.8,
+        "outMax": 1
+      },
+      "emissiveMultiplier": 15
+    },
+    "1351": {
+      "preset": "Mon Gazza Buildings",
+      "emissive": {
+        "lo": 0.35,
+        "hi": 0.95,
+        "outMax": 1
+      },
+      "emissiveMultiplier": 15
+    },
+    "1352": {
+      "preset": "Glow",
+      "emissive": {
+        "lo": 0.35,
+        "hi": 0.8,
+        "outMax": 1
+      },
+      "emissiveMultiplier": 15
+    },
+    "1353": {
+      "preset": "Mon Gazza Buildings",
+      "emissive": {
+        "source": 1,
+        "useKey": true,
+        "key": [0.1714, 0.6654, 1],
+        "keyTol": 0.101,
+        "keySoft": 0.104,
+        "outMax": 1
+      },
+      "emissiveMultiplier": 1.62
+    },
+    "1354": {
+      "preset": "Metal"
+    },
+    "1355": {
+      "preset": "Mon Gazza Buildings"
+    },
+    "1356": {
+      "preset": "Mon Gazza Floor"
+    },
+    "1357": {
+      "preset": "Mon Gazza Buildings"
+    },
+    "1371": {
+      "preset": "Metal"
+    },
+    "1372": {
+      "preset": "Mon Gazza Buildings"
+    },
+    "1373": {
+      "preset": "Metal"
+    },
+    "1374": {
+      "preset": "Metal"
+    },
+    "1375": {
+      "preset": "Metal"
+    },
+    "1376": {
+      "preset": "Mon Gazza Buildings"
+    },
+    "1377": {
+      "preset": "Metal"
+    },
+    "1378": {
+      "preset": "Metal"
+    },
+    "1379": {
+      "preset": "Metal"
+    },
+    "1380": {
+      "preset": "Rusted Metal"
+    },
+    "1381": {
+      "preset": "Mon Gazza Floor"
+    },
+    "1382": {
+      "preset": "Rusted Metal"
+    },
+    "1383": {
+      "preset": "Metal"
+    },
+    "1384": {
+      "preset": "Mon Gazza Cliff"
+    },
+    "1385": {
+      "preset": "Metal"
+    },
+    "1386": {
+      "preset": "Metal"
+    },
+    "1387": {
+      "preset": "Mon Gazza Floor"
+    },
+    "1388": {
+      "preset": "Rusted Metal"
+    },
+    "1389": {
+      "preset": "Lava"
+    },
+    "1390": {
+      "preset": "Metal"
+    },
+    "1391": {
+      "preset": "Glow",
+      "emissiveMultiplier": 26.25
+    },
+    "1392": {
+      "preset": "Glow",
+      "emissiveMultiplier": 26.25
+    },
+    "1393": {
+      "preset": "Glow",
+      "emissiveMultiplier": 26.25
+    },
+    "1394": {
+      "preset": "Glow",
+      "emissiveMultiplier": 26.25
+    },
+    "1395": {
+      "preset": "Metal",
+      "emissive": {
+        "useKey": true,
+        "key": [1, 0.6, 0],
+        "keyTol": 0.12,
+        "keySoft": 0.08,
+        "outMax": 1
+      },
+      "emissiveMultiplier": 8
+    },
+    "1396": {
+      "preset": "Metal"
+    },
+    "1397": {
+      "preset": "Rusted Metal"
+    },
+    "1398": {
+      "preset": "Mon Gazza Floor"
+    },
+    "1399": {
+      "preset": "Mon Gazza Buildings"
+    },
+    "1400": {
+      "preset": "Mon Gazza Buildings"
+    },
+    "1401": {
+      "preset": "Metal"
+    },
+    "1402": {
+      "preset": "Mon Gazza Floor"
+    },
+    "1403": {
+      "preset": "Metal"
+    },
+    "1404": {
+      "preset": "Metal"
+    },
+    "1405": {
+      "preset": "Mon Gazza Floor"
+    },
+    "1406": {
+      "preset": "Mon Gazza Cliff"
+    },
+    "1407": {
+      "preset": "Metal",
+      "emissive": {
+        "lo": 0.6,
+        "hi": 0.9,
+        "outMax": 1
+      },
+      "emissiveMultiplier": 10
+    },
+    "1408": {
+      "preset": "Metal"
+    },
+    "1409": {
+      "preset": "Glow",
+      "emissive": {
+        "lo": 0.35,
+        "hi": 1,
+        "outMax": 1
+      },
+      "emissiveMultiplier": 8
+    },
+    "1410": {
+      "preset": "Glow",
+      "emissive": {
+        "lo": 0.75,
+        "hi": 1,
+        "outMax": 1
+      },
+      "emissiveMultiplier": 10
+    },
+    "1422": {
+      "preset": "Glow",
+      "roughness": {
+        "outMin": 0,
+        "outMax": 0.236
+      },
+      "metallic": {
+        "outMax": 1
+      },
+      "height": {
+        "outMin": 0.063,
+        "outMax": 0.937
+      },
+      "emissiveMultiplier": 83.19,
+      "heightScale": 0,
+      "normalStrength": 0.06
+    },
+    "1432": {
+      "preset": "Buildings",
+      "emissive": {
+        "source": 1,
+        "lo": 0.38,
+        "useKey": true,
+        "key": [0.05286, 0.1441, 0.2961],
+        "keyTol": 0.359,
+        "outMax": 1
+      },
+      "height": {
+        "outMin": 0.5,
+        "outMax": 0.5
+      },
+      "emissiveMultiplier": 23.85,
+      "emissiveUseTint": true,
+      "emissiveTint": [0.2582, 0.6654, 0.9216],
+      "halo": 0.9,
+      "heightScale": 0.02,
+      "normalStrength": 1,
+      "normalBlur": 0
+    },
+    "1433": {
+      "preset": "Buildings",
+      "emissive": {
+        "useKey": true,
+        "outMax": 1
+      },
+      "height": {
+        "outMin": 0.5,
+        "outMax": 0.5
+      },
+      "emissiveMultiplier": 8.28,
+      "emissiveSaturation": 0,
+      "heightScale": 0.02,
+      "normalStrength": 1,
+      "normalBlur": 0
+    },
+    "1438": {
+      "preset": "Buildings",
+      "roughness": {
+        "outMin": 0.213,
+        "outMax": 1
+      },
+      "emissive": {
+        "useKey": true,
+        "key": [0.7305, 0.9216, 0.2961],
+        "keyTol": 0.164,
+        "outMax": 1
+      },
+      "height": {
+        "outMin": 0.067
+      },
+      "emissiveMultiplier": 47.11,
+      "emissiveUseTint": true,
+      "emissiveTint": [0.7305, 0.9216, 0.2961],
+      "halo": 1.3,
+      "heightScale": 0.007,
+      "normalStrength": 1.22,
+      "normalBlur": 0
+    },
+    "1457": {
+      "preset": "Metal",
+      "roughness": {
+        "outMin": 0.118,
+        "outMax": 0.87
+      },
+      "metallic": {
+        "source": 1,
+        "useKey": true,
+        "key": [0.4125, 0.3325, 0.2961]
+      },
+      "height": {
+        "outMin": 0.5,
+        "outMax": 0.5
+      },
+      "heightScale": 0.02,
+      "normalStrength": 1,
+      "normalBlur": 0
+    },
+    "1460": {
+      "preset": "Metal",
+      "roughness": {
+        "outMin": 0.118,
+        "outMax": 0.87
+      },
+      "metallic": {
+        "source": 1,
+        "useKey": true,
+        "key": [0.4125, 0.3325, 0.2961]
+      },
+      "height": {
+        "outMin": 0.5,
+        "outMax": 0.5
+      },
+      "heightScale": 0.02,
+      "normalStrength": 1,
+      "normalBlur": 0
+    },
+    "1462": {
+      "preset": "Metal",
+      "roughness": {
+        "outMin": 0.118,
+        "outMax": 0.87
+      },
+      "metallic": {
+        "source": 1,
+        "useKey": true,
+        "key": [0.4125, 0.3325, 0.2961]
+      },
+      "emissive": {
+        "useKey": true,
+        "key": [0.06848, 0.7305, 0.06848],
+        "keyTol": 0.125,
+        "outMax": 1
+      },
+      "height": {
+        "outMin": 0.5,
+        "outMax": 0.5
+      },
+      "emissiveMultiplier": 11.05,
+      "heightScale": 0.02,
+      "normalStrength": 1,
+      "normalBlur": 0
+    },
+    "1468": {
+      "preset": "Malastare Cliff"
+    },
+    "1469": {
+      "preset": "Malastare Cliff"
+    },
+    "1470": {
+      "preset": "Malastare Cliff"
+    },
+    "1471": {
+      "preset": "Malastare Cliff"
+    },
+    "1472": {
+      "preset": "Malastare Cliff"
+    },
+    "1473": {
+      "preset": "Malastare Floor"
+    },
+    "1474": {
+      "preset": "Malastare Cliff"
+    },
+    "1475": {
+      "preset": "Malastare Cliff"
+    },
+    "1476": {
+      "preset": "Malastare Cliff",
+      "roughness": {
+        "outMin": 0.6,
+        "outMax": 0.6
+      },
+      "emissive": {
+        "key": [0.9216, 0.855, 0.01444],
+        "keyTol": 0.128,
+        "keySoft": 0.153
+      },
+      "height": {
+        "invert": true
+      },
+      "emissiveMultiplier": 34.2,
+      "emissiveUseTint": true,
+      "emissiveTint": [0.9216, 0.855, 0.01444],
+      "halo": 0.23,
+      "normalStrength": 1.43,
+      "normalBlur": 0
+    },
+    "1477": {
+      "preset": "Glow",
+      "emissive": {
+        "lo": 0.3,
+        "hi": 0.8,
+        "outMax": 1
+      },
+      "emissiveMultiplier": 10
+    },
+    "1478": {
+      "preset": "Malastare Floor"
+    },
+    "1479": {
+      "preset": "Malastare Cliff",
+      "roughness": {
+        "outMin": 0.6,
+        "outMax": 0.6
+      },
+      "emissive": {
+        "useKey": false,
+        "key": [1, 1, 1],
+        "keyTol": 0.05,
+        "keySoft": 0.05,
+        "outMax": 0
+      },
+      "height": {
+        "invert": true
+      },
+      "emissiveMultiplier": 1,
+      "halo": 0,
+      "normalStrength": 1.43,
+      "normalBlur": 0
+    },
+    "1480": {
+      "preset": "Malastare Cliff"
+    },
+    "1481": {
+      "preset": "Malastare Cliff"
+    },
+    "1482": {
+      "preset": "Metal"
+    },
+    "1483": {
+      "preset": "Malastare Buildings"
+    },
+    "1484": {
+      "preset": "Liquid"
+    },
+    "1498": {
+      "preset": "Rusted Metal"
+    },
+    "1499": {
+      "preset": "Rusted Metal"
+    },
+    "1500": {
+      "preset": "Rusted Metal"
+    },
+    "1501": {
+      "preset": "Metal"
+    },
+    "1502": {
+      "preset": "Rusted Metal",
+      "emissive": {
+        "useKey": true,
+        "key": [0.35, 0.75, 0.95],
+        "keyTol": 0.14,
+        "keySoft": 0.06,
+        "outMin": 0,
+        "outMax": 1
+      },
+      "emissiveMultiplier": 4
+    },
+    "1597": {
+      "preset": "Cloths"
+    },
+    "1598": {
+      "preset": "Pod Hull"
+    },
+    "1625": {
+      "preset": "Glow",
+      "emissiveMultiplier": 239.4,
+      "halo": 0.59
+    },
+    "1626": {
+      "preset": "Tatooine Cliff"
+    },
+    "1627": {
+      "preset": "Tatooine Cliff"
+    },
+    "1628": {
+      "preset": "Tatooine Buildings"
+    },
+    "1629": {
+      "preset": "Ando Floor"
+    },
+    "1630": {
+      "preset": "Ando Floor"
+    },
+    "1631": {
+      "preset": "Ando Floor"
+    },
+    "1647": {
+      "preset": "Metal",
+      "roughness": {
+        "outMin": 0.555,
+        "outMax": 1
+      },
+      "height": {
+        "outMin": 0,
+        "outMax": 1
+      },
+      "normalStrength": 8.56,
+      "normalBlur": 0
+    }
+  },
+  "uses": {
+    "103": {
+      "1:725256": {
+        "emissive": {
+          "outMax": 0
+        }
+      }
+    }
+  }
+}
