@@ -338,7 +338,7 @@ int main(int argc, char** argv) {
     std::vector<Headlight> podHeadlights; // where the pod's are this frame (scene space; none: no pod)
     float peakOverride = 0.0f, paperWhiteOverride = 0.0f; // nits; 0 = use what Windows reports
     Streamline::UpscaleMode startUpscale = Streamline::UpscaleMode::Performance;
-    bool startFrameGen = false;
+    int startFrameGen = -1; // --fg / --no-fg, or saved; -1: on, where the card has it (not for tools)
     bool vsync = true; // --no-vsync
     bool startRayReconstruction = true; // DLSS-RR denoising when available
     float timeOfDay = 10.5f;  // hours
@@ -581,7 +581,7 @@ int main(int argc, char** argv) {
                 startUpscale = Streamline::UpscaleMode(m);
         startRayReconstruction = s.flag("rayReconstruction", startRayReconstruction);
         startDenoised = s.flag("denoiser", startDenoised);
-        startFrameGen = s.flag("frameGeneration", startFrameGen);
+        if (!s.text("frameGeneration").empty()) startFrameGen = s.flag("frameGeneration", true) ? 1 : 0;
         tracerShows = s.flag("tracerShows", tracerShows);
         if (!s.text("gameResolution").empty()) gameResolution = s.text("gameResolution");
         if (!s.text("gameWindowSize").empty()) gameWindowSize = s.text("gameWindowSize");
@@ -674,7 +674,8 @@ int main(int argc, char** argv) {
         else if (std::strcmp(argv[i], "--settings") == 0 && i + 1 < argc) ++i; // (read above)
         else if (std::strcmp(argv[i], "--raw") == 0) startDenoised = false;
         else if (std::strcmp(argv[i], "--quit-after") == 0 && i + 1 < argc) quitAfterSeconds = float(std::atof(argv[++i]));
-        else if (std::strcmp(argv[i], "--fg") == 0) startFrameGen = true;
+        else if (std::strcmp(argv[i], "--fg") == 0) startFrameGen = 1;
+        else if (std::strcmp(argv[i], "--no-fg") == 0) startFrameGen = 0;
         else if (std::strcmp(argv[i], "--no-vsync") == 0) vsync = false;
         else if (std::strcmp(argv[i], "--no-rr") == 0) startRayReconstruction = false;
         else if (std::strcmp(argv[i], "--time") == 0 && i + 1 < argc) timeOfDay = float(std::atof(argv[++i]));
@@ -795,6 +796,7 @@ int main(int argc, char** argv) {
     // A recording: its tags, where it starts, the pictures asked for; the window at the game's size.
     swe1r::Replay replay;
     const bool replaying = !replayPath.empty();
+    if (startFrameGen < 0) startFrameGen = noInput || hidden || replaying || screenshotPath ? 0 : 1;
     const bool replayFollowsHost = replaying && pictureOut; // (the DLL's player says which frame)
     std::vector<std::pair<size_t, std::string>> replayShots; // frame, name
     size_t replayShotNext = 0;
@@ -894,7 +896,7 @@ int main(int argc, char** argv) {
     DisplayHdr displayHdr = queryHdr();
     bool wantHdr = (displayHdr.enabled || forceHdr) && !forceSdr; // default to HDR when Windows HDR is on
     int hdrChoice = forceSdr ? 0 : forceHdr ? 1 : -1; // the user's (saved, or --hdr / --sdr); -1: as the display
-    bool wantFrameGen = startFrameGen && streamline.frameGenSupported();
+    bool wantFrameGen = startFrameGen > 0 && streamline.frameGenSupported();
     // Into the game: its 8-bit SDR picture, and no frames of EP1ReTraced's own to make up.
     if (gameHosted) {
         wantHdr = replaying && !pictureOut && forceHdr; // (--hdr: a recording's flight filmed in HDR10)

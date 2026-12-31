@@ -41,7 +41,8 @@ how to check your download, and everything the mod does on your computer.
 such a file is put beside it, as `<file>.new`).
 
 **To uninstall**, use Windows' list of installed apps. The game's original `ddraw.dll` and controller settings are put back,
-and your saved game isn't touched. You don't need Steam's "Verify integrity of game files".
+and your saved game isn't touched. It asks before removing your captures or your settings, and moves them to the Recycle
+Bin. You don't need Steam's "Verify integrity of game files".
 
 **Careful: "Verify integrity" resets your saved game**, with or without this mod. Copy the game's `data\player` folder
 first. If you've used it and the mod is gone, run the setup again.
@@ -75,7 +76,8 @@ EP1ReTraced Gamepad off in that tab, so that the game sees your wheel itself.
 
 ### If it runs slowly
 
-In the menu's Settings tab, choose a faster DLSS mode, turn on Frame Generation, or lower the number of bounces.
+In the menu's Settings tab, choose a faster DLSS mode or lower the number of bounces. Frame Generation is on by default on
+cards that have it (GeForce RTX 40 series and newer).
 
 ### If something is wrong
 

@@ -17,7 +17,7 @@
 ## NVIDIA RTX
 - DLSS Super Resolution (Quality to Ultra Performance).
 - DLSS Ray Reconstruction (the denoiser), or an SVGF denoiser.
-- DLSS Frame Generation, inside the game's window.
+- DLSS Frame Generation, inside the game's window, on by default where the card has it.
 - NVIDIA Reflex (low latency).
 
 ## Display

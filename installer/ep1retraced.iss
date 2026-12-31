@@ -8,7 +8,7 @@
 ;   ep1-retraced\app    EP1ReTraced, its DLLs and shaders, replaced on each install.
 ;   ep1-retraced\app\data\*  the look settings: a file the user edited (changed since it was last
 ;                   installed) is kept, the new one put beside it as <file>.new.
-; Uninstall leaves the user's files (looks, recordings, logs) unless asked to delete them too.
+; Uninstall leaves the user's files (looks, captures, logs, settings) unless asked to move them to the Recycle Bin.
 
 #ifndef Dist
   #define Dist "..\dist"
@@ -335,6 +335,115 @@ begin
   end;
 end;
 
+{ What the user made or changed goes to the Recycle Bin, never deleted for good; Windows asks itself about what does not
+  fit in it. }
+type
+  TFileOperation = record
+    Window: HWND;
+    Action: UINT;
+    From, Into: String;
+    Flags: Word;
+    Aborted: BOOL;
+    Names: HWND;
+    Title: String;
+  end;
+
+function SHFileOperation(var Operation: TFileOperation): Integer;
+  external 'SHFileOperationW@shell32.dll stdcall uninstallonly';
+
+procedure Recycle(Path: String);
+var
+  Operation: TFileOperation;
+begin
+  if not FileExists(Path) and not DirExists(Path) then Exit;
+  Operation.Action := 3; { FO_DELETE }
+  Operation.From := Path + #0#0;
+  Operation.Flags := $4050; { FOF_ALLOWUNDO, FOF_NOCONFIRMATION, FOF_WANTNUKEWARNING }
+  SHFileOperation(Operation);
+end;
+
+{ What is in a folder: all but one name of it, or its files alone (Keep empty); then the folder itself, once empty. }
+procedure RecycleAllBut(Dir, Keep: String);
+var
+  Found: TFindRec;
+  Names: TStringList;
+  I: Integer;
+begin
+  Names := TStringList.Create;
+  try
+    if FindFirst(Dir + '\*', Found) then
+      try
+        repeat
+          if (Found.Name <> '.') and (Found.Name <> '..') and (CompareText(Found.Name, Keep) <> 0) and
+             ((Keep <> '') or (Found.Attributes and FILE_ATTRIBUTE_DIRECTORY = 0)) then
+            Names.Add(Found.Name);
+        until not FindNext(Found);
+      finally
+        FindClose(Found);
+      end;
+    for I := 0 to Names.Count - 1 do Recycle(Dir + '\' + Names[I]);
+  finally
+    Names.Free;
+  end;
+  RemoveDir(Dir);
+end;
+
+{ The recordings in a folder, added to a count and a size. }
+procedure CountFiles(Dir: String; var Count: Integer; var Bytes: Int64);
+var
+  Found: TFindRec;
+  High: Int64;
+begin
+  if not FindFirst(Dir + '\*', Found) then Exit;
+  try
+    repeat
+      if Found.Attributes and FILE_ATTRIBUTE_DIRECTORY = 0 then begin
+        High := Found.SizeHigh;
+        Count := Count + 1;
+        Bytes := Bytes + High * 65536 * 65536 + Found.SizeLow;
+      end;
+    until not FindNext(Found);
+  finally
+    FindClose(Found);
+  end;
+end;
+
+function SizeText(Bytes: Int64): String;
+var
+  Tenths: Int64;
+begin
+  Tenths := Bytes div 100000000;
+  if Tenths >= 10 then Result := IntToStr(Tenths div 10) + '.' + IntToStr(Tenths mod 10) + ' GB'
+  else if Bytes >= 1000000 then Result := IntToStr(Bytes div 1000000) + ' MB'
+  else Result := 'less than 1 MB';
+end;
+
+{ The user's own files stay unless they say otherwise: their recordings asked about apart from the rest. }
+procedure AskAboutFiles(Dir: String);
+var
+  Count: Integer;
+  Bytes: Int64;
+begin
+  Count := 0;
+  Bytes := 0;
+  CountFiles(Dir + '\captures', Count, Bytes);
+  CountFiles(Dir + '\app\flights', Count, Bytes);
+  if (Count > 0) and
+     (MsgBox('You have ' + IntToStr(Count) + ' session captures and camera flights (' + SizeText(Bytes) + ') in' + #13#10 + Dir + #13#10#13#10 +
+             'Move them to the Recycle Bin? Choose No to keep them.', mbConfirmation, MB_YESNO or MB_DEFBUTTON2) = IDYES) then begin
+    Recycle(Dir + '\captures');
+    Recycle(Dir + '\app\flights');
+  end;
+  if MsgBox('Move your EP1ReTraced settings, the looks and materials you edited, and the logs to the Recycle Bin?' + #13#10 +
+            'Choose No to keep them for the next time you install it.' + #13#10#13#10 +
+            'Your captures, videos and saved game are not part of this.', mbConfirmation, MB_YESNO or MB_DEFBUTTON2) <> IDYES then Exit;
+  Recycle(ExpandConstant('{userappdata}\EP1ReTraced'));
+  RecycleAllBut(Dir + '\app', 'flights');
+  RemoveDir(Dir + '\captures'); { (when empty) }
+  DelTree(Dir + '\uninstall', True, True, True); { (the uninstaller's own) }
+  RecycleAllBut(Dir, '');
+end;
+
 procedure CurUninstallStepChanged(CurUninstallStep: TUninstallStep);
 var
   App: String;
@@ -347,10 +456,5 @@ begin
     if FileExists(App + 'ddraw.dll') and IsOurs(App + 'ddraw.dll') then DeleteFile(App + 'ddraw.dll');
     if not FileExists(App + 'ddraw.dll') then RenameFile(App + Original, App + 'ddraw.dll');
   end;
-  if DirExists(App + 'ep1-retraced') and not UninstallSilent() and
-     (MsgBox('Also delete your EP1ReTraced files: the looks and materials, recordings, logs and settings?' + #13#10 +
-             '(' + App + 'ep1-retraced)', mbConfirmation, MB_YESNO or MB_DEFBUTTON2) = IDYES) then begin
-    DelTree(App + 'ep1-retraced', True, True, True);
-    DelTree(ExpandConstant('{userappdata}\EP1ReTraced'), True, True, True);
-  end;
+  if DirExists(App + 'ep1-retraced') and not UninstallSilent() then AskAboutFiles(App + 'ep1-retraced');
 end;

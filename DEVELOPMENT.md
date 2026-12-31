@@ -106,7 +106,7 @@ ImGui and NVIDIA Streamline.
 | `--replay-moving` | Replay pictures while moving (with motion blur), not held still |
 | `--size WxH` | Window size in pixels |
 | `--hdr`, `--sdr`, `--peak-nits N`, `--paper-white N` | Output mode and display values (default: what Windows reports) |
-| `--dlss MODE`, `--no-rr`, `--fg` | DLSS mode; SVGF + DLSS SR instead of Ray Reconstruction; Frame Generation on |
+| `--dlss MODE`, `--no-rr`, `--fg`, `--no-fg` | DLSS mode; SVGF + DLSS SR instead of Ray Reconstruction; Frame Generation on or off (by default on, off for tools) |
 | `--no-vsync` | Start with vsync off (the Rendering tab's VSync; on by default, inside the game too) |
 | `--raw`, `--bounces N`, `--exposure E` | Denoiser off, bounces, exposure |
 | `--time H`, `--day-cycle` | Time of day (hours), day cycle on |
